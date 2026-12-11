@@ -6,6 +6,8 @@
 | [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 87/100 | Publicable |
 | [Ada Lovelace](skills/ada-lovelace/) | Historia de la computación | Histórico | Recreación interpretativa | 95/100 | Publicable |
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial | 96/100 | Publicable |
+| [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | Publicable |
+| [Saitama](skills/saitama/) | One-Punch Man | Ficticio | Fan-work no oficial | 95/100 | Publicable |
 
 ## Línea para el índice del repositorio
 

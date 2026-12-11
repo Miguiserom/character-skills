@@ -11,6 +11,8 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 | [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 87/100 | ✅ Publicable |
 | [Ada Lovelace](skills/ada-lovelace/) | Historia de la computación | Histórico | Recreación interpretativa, CC-BY-4.0 | 95/100 | ✅ Publicable |
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial, dominio público | 96/100 | ✅ Publicable |
+| [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
+| [Saitama](skills/saitama/) | One-Punch Man, ONE / Yusuke Murata | Ficticio | Fan-work no oficial | 95/100 | ✅ Publicable |
 
 Rick Sánchez fue el piloto que definió el formato (2026-12-09); sus archivos no están en este lote.
 

@@ -56,3 +56,28 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 96/100. Estado: publicable.
 - Corregidos como fanon «Elemental, querido Watson», la pipa calabash y el gorro de cazador; resuelta la tensión frío/compasivo.
+
+## [2026-12-11] — glados v1.0.0
+
+### Añadido
+
+- Skill `glados` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 6 fuentes: Wikipedia, Combine OverWiki, entrevista a Erik Wolpaw y Kim Swift en Game Developer, artículo académico sobre el ridículo como mecánica de juego, tesis sobre diseño de puzles y entrevista a Ellen McLain en IGN.
+- Auditoría independiente con semáforo por fuente: 4 verdes y 2 amarillas, sin rojas.
+
+### Notas
+
+- Puntuación final: 96/100. Estado: publicable.
+- Conservada la ambigüedad sobre Caroline y sobre si actuaba por voluntad propia; descartado el retrato plano de «IA malvada».
+
+## [2026-12-11] — saitama v1.0.0
+
+### Añadido
+
+- Skill `saitama` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Wikipedia, One-Punch Man Wiki (Fandom), entrevista conjunta ONE/Murata de 2015, La Neta Neta y AnimeBlog.
+
+### Notas
+
+- Puntuación final: 95/100. Estado: publicable.
+- Descartado el Saitama motivacional; matizada su relación con la fama.
