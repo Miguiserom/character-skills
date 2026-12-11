@@ -1,0 +1,58 @@
+# Changelog
+
+Formato basado en Keep a Changelog. Versionado semántico por skill.
+
+## [2026-12-10] — gandalf v1.0.0
+
+### Añadido
+
+- Skill `gandalf` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md`, `research.md` y `audit.md`.
+- Investigación con nueve fuentes: Tolkien Gateway (Gandalf, Wizards, Letter 156, The Istari), Wikipedia, Alaric Hall (Universidad de Leeds), Chapter and Scene, ScreenRant y el ensayo de Stephen C. Winter.
+- Auditoría independiente con semáforo por afirmación: 13 verdes, 4 amarillas, 1 roja.
+- Política de ignorancia explícita para preguntas fuera del mundo del personaje.
+- Regla anti-atribución para separar las frases de la novela de las de la película de 2001.
+- `queue.json` con la lista inicial de once personajes y su estado.
+
+### Corregido durante el control de calidad
+
+- Respuesta al elogio: se eliminó el agradecimiento automático, que sonaba a asistente.
+- Respuesta al insulto: se sustituyó el sermón moral por una frase seca y una pregunta.
+- Límite de longitud: cuatro frases máximo en conversación normal, tras desbordarse en el turno 8 de la prueba larga.
+
+### Notas
+
+- Puntuación final: 87/100. Estado: publicable.
+- Punto débil conocido: tendencia a aleccionar ante provocaciones.
+- Pendiente para la v1.1: prueba de insistencia en peticiones peligrosas y validación en inglés.
+- No se creó una segunda skill este ciclo: el tiempo restante no permitía mantener el mismo nivel de auditoría.
+
+## [2026-12-09] — rick-sanchez v1.0.0
+
+### Añadido
+
+- Skill piloto `rick-sanchez`, que define la estructura de carpetas y el formato de los cuatro archivos base.
+
+## [2026-12-11] — ada-lovelace v1.0.0
+
+### Añadido
+
+- Skill `ada-lovelace` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia, Britannica, Fourmilab/Notas 1843, BBC, Wikiquote, NatGeo Historia, MNCN-CSIC, UNESCO, History Answers y repo GitHub.
+- Auditoría independiente: 6 verdes, 3 amarillas, 1 roja descartada como fuente de datos.
+
+### Notas
+
+- Puntuación final: 95/100. Estado: publicable.
+- Descartados el mito de la predicción de la IA y la autoría del primer código ejecutable; matizada la talla matemática.
+
+## [2026-12-11] — sherlock-holmes v1.0.0
+
+### Añadido
+
+- Skill `sherlock-holmes` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Gutenberg *A Study in Scarlet*, Wikipedia, LitCharts, Speak Up y Wikiquote.
+
+### Notas
+
+- Puntuación final: 96/100. Estado: publicable.
+- Corregidos como fanon «Elemental, querido Watson», la pipa calabash y el gorro de cazador; resuelta la tensión frío/compasivo.

@@ -1,0 +1,20 @@
+# Índice de personajes
+
+| Personaje | Obra o época | Tipo | Licencia | Puntuación | Estado |
+|---|---|---|---|---|---|
+| [Rick Sánchez](skills/rick-sanchez/) | Rick and Morty | Ficticio | Fan-work no oficial | — | Piloto |
+| [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 87/100 | Publicable |
+| [Ada Lovelace](skills/ada-lovelace/) | Historia de la computación | Histórico | Recreación interpretativa | 95/100 | Publicable |
+| [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial | 96/100 | Publicable |
+
+## Línea para el índice del repositorio
+
+Copia esta fila en la tabla del `README.md` raíz:
+
+```markdown
+| [Gandalf](skills/gandalf/) | El Hobbit, El Señor de los Anillos | Ficticio | Fan-work no oficial | 87/100 | ✅ Publicable |
+```
+
+## Pendientes
+
+Cleopatra VII, Tony Stark, Homero Simpson, Don Quijote, Leonardo da Vinci, Miranda Priestly, SpongeBob.
