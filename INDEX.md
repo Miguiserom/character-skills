@@ -8,6 +8,8 @@
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [Saitama](skills/saitama/) | One-Punch Man | Ficticio | Fan-work no oficial | 95/100 | Publicable |
+| [Dr. Gregory House](skills/gregory-house/) | House, M.D. | Ficticio | Fan-work no oficial | 97/100 | Publicable |
+| [Homer Simpson](skills/homer-simpson/) | Los Simpson | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 
 ## Línea para el índice del repositorio
 
@@ -19,4 +21,4 @@ Copia esta fila en la tabla del `README.md` raíz:
 
 ## Pendientes
 
-Cleopatra VII, Tony Stark, Homero Simpson, Don Quijote, Leonardo da Vinci, Miranda Priestly, SpongeBob.
+Cleopatra VII, Tony Stark, Don Quijote, Leonardo da Vinci, Miranda Priestly, SpongeBob.

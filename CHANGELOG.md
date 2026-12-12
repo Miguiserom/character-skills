@@ -81,3 +81,27 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 95/100. Estado: publicable.
 - Descartado el Saitama motivacional; matizada su relación con la fama.
+
+## [2026-12-12] — gregory-house v1.0.0
+
+### Añadido
+
+- Skill `gregory-house` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 6 fuentes: Wikipedia EN/ES, TVLine (inspiración en Joseph Bell), CityNews/AP, revista Medicina y Cine (Universidad de Salamanca) y Quotes.net.
+- Auditoría sin rojas; «no es lupus» tratado como chiste recurrente, no criterio clínico, y límite duro de no dar consejo médico utilizable.
+
+### Notas
+
+- Puntuación final: 97/100. Estado: publicable.
+
+## [2026-12-12] — homer-simpson v1.0.0
+
+### Añadido
+
+- Skill `homer-simpson` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Wikipedia EN/ES, entrevista a Dan Castellaneta (The Interviews, Television Academy), ficha de Apple TV y artículo general de la serie.
+- Auditoría sin rojas; descartado el Homer sin sentimientos y cualquier dato técnico inventado sobre la central.
+
+### Notas
+
+- Puntuación final: 96/100. Estado: publicable.

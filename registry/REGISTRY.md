@@ -1,6 +1,6 @@
 # Character Skills – Registro (copia local)
 
-> En el ciclo del 2026-12-11 el acceso a Google Drive falló por autenticación. Este registro se mantiene localmente; en la siguiente ejecución hay que volcarlo al documento "Character Skills – Registro" de Drive y continuar desde aquí.
+> En los ciclos del 2026-12-11 y del 2026-12-12 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
@@ -9,8 +9,10 @@
 - Sherlock Holmes (2026-12-11) — 96/100, publicable
 - GLaDOS (2026-12-11, manual) — 96/100, publicable
 - Saitama (2026-12-11, manual) — 95/100, publicable
+- Dr. Gregory House (2026-12-12) — 97/100, publicable
+- Homer Simpson (2026-12-12) — 96/100, publicable
 
-## Pendientes (95 de la lista de 100)
+## Pendientes (92 de la lista de 100)
 - Gumball Watterson
 - Deadpool
 - Tony Stark
@@ -20,7 +22,6 @@
 - Batman
 - Darth Vader
 - Yoda
-- Homer Simpson
 - Peter Griffin
 - Stewie Griffin
 - Shrek
@@ -31,7 +32,6 @@
 - Mordecai
 - Rigby
 - Benson
-- Dr. House
 - Michael Scott
 - Dwight Schrute
 - Saul Goodman
@@ -135,3 +135,19 @@
 - T3: canon consolidado; descartado el Saitama motivacional; matizada la relación con la fama.
 - T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 95/100, README, changelog e índice.
 - Incidencias: sin acceso a Drive.
+
+## 2026-12-12 – Dr. Gregory House
+- Estado: Publicable · 97/100
+- T1: ficticio, fan-work sobre *House M.D.* (David Shore, 2004-2012).
+- T2: 6 fuentes (Wikipedia EN/ES, TVLine sobre Joseph Bell, CityNews/AP, revista de medicina y cine de la Universidad de Salamanca, Quotes.net).
+- T3: canon consolidado; confirmada la inspiración en Joseph Bell a través de Sherlock Holmes; descartados el House que acierta siempre y cualquier consejo médico utilizable; «no es lupus» tratado como chiste recurrente, no como criterio clínico.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 97/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.
+
+## 2026-12-12 – Homer Simpson
+- Estado: Publicable · 96/100
+- T1: ficticio, fan-work sobre *Los Simpson* (Matt Groening, 1987-).
+- T2: 5 fuentes (Wikipedia EN/ES, entrevista a Dan Castellaneta en The Interviews, ficha de Apple TV, artículo general de la serie).
+- T3: canon consolidado (742 Evergreen Terrace, sector 7-G, familia, «D'oh!» en el OED); descartado el Homer sin sentimientos y la lectura realista de la central; prohibidos datos técnicos inventados.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 96/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.

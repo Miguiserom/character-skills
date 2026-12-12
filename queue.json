@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -60,13 +60,13 @@
     },
     {
       "id": "homer-simpson",
-      "name": "Homero Simpson",
+      "name": "Homer Simpson",
       "origin": "The Simpsons",
       "type": "ficticio",
       "license": "fan-work-no-oficial",
-      "status": "pendiente",
-      "completed_at": null,
-      "score": null
+      "status": "publicado",
+      "completed_at": "2026-12-12",
+      "score": 96
     },
     {
       "id": "don-quijote",
@@ -137,6 +137,16 @@
       "status": "publicado",
       "completed_at": "2026-12-11",
       "score": 95
+    },
+    {
+      "id": "gregory-house",
+      "name": "Dr. Gregory House",
+      "origin": "House, M.D.",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-12",
+      "score": 97
     }
   ]
 }

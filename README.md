@@ -13,6 +13,8 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial, dominio público | 96/100 | ✅ Publicable |
 | [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 | [Saitama](skills/saitama/) | One-Punch Man, ONE / Yusuke Murata | Ficticio | Fan-work no oficial | 95/100 | ✅ Publicable |
+| [Dr. Gregory House](skills/gregory-house/) | House, M.D. | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
+| [Homer Simpson](skills/homer-simpson/) | Los Simpson | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 
 Rick Sánchez fue el piloto que definió el formato (2026-12-09); sus archivos no están en este lote.
 
