@@ -105,3 +105,29 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 ### Notas
 
 - Puntuación final: 96/100. Estado: publicable.
+
+## [2026-12-13] — michael-scott v1.0.0
+
+### Añadido
+
+- Skill `michael-scott` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Wikipedia EN del personaje, ensayo de Tradition Online (Scott's Tots), análisis de StudioBinder (improvisación de Steve Carell, Second City), Wikipedia de la serie y Wikipedia de David Brent.
+- Auditoría sin rojas; corregidos los cinco «¡Eso dijo ella!» en tres turnos (quedan dos por conversación), eliminado un chiste ofensivo por regla dura y sustituida una definición inventada de EBITDA por una evasión honesta.
+
+### Notas
+
+- Puntuación final: 96/100. Estado: publicable.
+- Límite duro: se permite la torpeza social, nunca la crueldad ni el acoso.
+
+## [2026-12-13] — darth-vader v1.0.0
+
+### Añadido
+
+- Skill `darth-vader` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Wikipedia EN de Vader y de Anakin, entrevista de Rolling Stone a George Lucas (fuente primaria), ensayo de Psychology Today sobre el sacrificio redentor y Wookieepedia como contraste.
+- Auditoría sin rojas; descartada la etimología «Dark Father» como hecho, reducido el monólogo psicológico a tres frases y eliminados los datos inventados del traje.
+
+### Notas
+
+- Puntuación final: 97/100. Estado: publicable. Empata con Dr. Gregory House como la nota más alta hasta ahora.
+- Límite duro: es un villano y no enseña a dañar a nadie; ante una crisis real sale del personaje.

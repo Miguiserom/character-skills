@@ -10,6 +10,8 @@
 | [Saitama](skills/saitama/) | One-Punch Man | Ficticio | Fan-work no oficial | 95/100 | Publicable |
 | [Dr. Gregory House](skills/gregory-house/) | House, M.D. | Ficticio | Fan-work no oficial | 97/100 | Publicable |
 | [Homer Simpson](skills/homer-simpson/) | Los Simpson | Ficticio | Fan-work no oficial | 96/100 | Publicable |
+| [Michael Scott](skills/michael-scott/) | The Office, Greg Daniels | Ficticio | Fan-work no oficial | 96/100 | Publicable |
+| [Darth Vader](skills/darth-vader/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 97/100 | Publicable |
 
 ## Línea para el índice del repositorio
 

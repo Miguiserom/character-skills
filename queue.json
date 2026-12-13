@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -146,6 +146,26 @@
       "license": "fan-work-no-oficial",
       "status": "publicado",
       "completed_at": "2026-12-12",
+      "score": 97
+    },
+    {
+      "id": "michael-scott",
+      "name": "Michael Scott",
+      "origin": "The Office, Greg Daniels",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-13",
+      "score": 96
+    },
+    {
+      "id": "darth-vader",
+      "name": "Darth Vader",
+      "origin": "Star Wars, George Lucas",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-13",
       "score": 97
     }
   ]

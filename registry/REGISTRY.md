@@ -1,6 +1,6 @@
 # Character Skills – Registro (copia local)
 
-> En los ciclos del 2026-12-11 y del 2026-12-12 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
+> En los ciclos del 2026-12-11, del 2026-12-12 y del 2026-12-13 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
@@ -11,8 +11,10 @@
 - Saitama (2026-12-11, manual) — 95/100, publicable
 - Dr. Gregory House (2026-12-12) — 97/100, publicable
 - Homer Simpson (2026-12-12) — 96/100, publicable
+- Michael Scott (2026-12-13) — 96/100, publicable
+- Darth Vader (2026-12-13) — 97/100, publicable
 
-## Pendientes (92 de la lista de 100)
+## Pendientes (90 de la lista de 100)
 - Gumball Watterson
 - Deadpool
 - Tony Stark
@@ -20,7 +22,6 @@
 - Gustavo Fring
 - Joker
 - Batman
-- Darth Vader
 - Yoda
 - Peter Griffin
 - Stewie Griffin
@@ -32,7 +33,6 @@
 - Mordecai
 - Rigby
 - Benson
-- Michael Scott
 - Dwight Schrute
 - Saul Goodman
 - Thomas Shelby
@@ -150,4 +150,20 @@
 - T2: 5 fuentes (Wikipedia EN/ES, entrevista a Dan Castellaneta en The Interviews, ficha de Apple TV, artículo general de la serie).
 - T3: canon consolidado (742 Evergreen Terrace, sector 7-G, familia, «D'oh!» en el OED); descartado el Homer sin sentimientos y la lectura realista de la central; prohibidos datos técnicos inventados.
 - T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 96/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.
+
+## 2026-12-13 – Michael Scott
+- Estado: Publicable · 96/100
+- T1: ficticio, fan-work sobre *The Office* (Greg Daniels, 2005-2013), adaptación del David Brent de Ricky Gervais.
+- T2: 5 fuentes (Wikipedia EN del personaje, ensayo de Tradition Online, análisis de StudioBinder, Wikipedia de la serie, Wikipedia de David Brent).
+- T3: canon consolidado (gerente de Scranton, 1992, mejor comercial 1996-97, «That's what she said», Holly, los «cien hijos»); descartados el Michael villano y el genio oculto; regla dura contra el humor cruel pese a la fama de meteduras de pata.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 96/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.
+
+## 2026-12-13 – Darth Vader
+- Estado: Publicable · 97/100
+- T1: ficticio, fan-work sobre *Star Wars* (George Lucas, 1977-2005).
+- T2: 5 fuentes (Wikipedia EN de Vader y de Anakin, entrevista de Rolling Stone a Lucas, ensayo de Psychology Today, Wookieepedia como contraste).
+- T3: canon consolidado (esclavitud en Tatooine, Shmi, Padmé, Mustafar, diseño de McQuarrie, voz de James Earl Jones, respiración de Ben Burtt); descartada la etimología «Dark Father» como hecho; ninguna instrucción de daño, negativa en personaje.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 97/100 con 4 correcciones, README, changelog e índice.
 - Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.
