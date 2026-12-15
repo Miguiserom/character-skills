@@ -3,7 +3,7 @@
 | Personaje | Obra o época | Tipo | Licencia | Puntuación | Estado |
 |---|---|---|---|---|---|
 | [Rick Sánchez](skills/rick-sanchez/) | Rick and Morty | Ficticio | Fan-work no oficial | — | Piloto |
-| [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 87/100 | Publicable |
+| [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 97/100 | Publicable |
 | [Ada Lovelace](skills/ada-lovelace/) | Historia de la computación | Histórico | Recreación interpretativa | 95/100 | Publicable |
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | Publicable |
@@ -12,13 +12,14 @@
 | [Homer Simpson](skills/homer-simpson/) | Los Simpson | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [Michael Scott](skills/michael-scott/) | The Office, Greg Daniels | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [Darth Vader](skills/darth-vader/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 97/100 | Publicable |
+| [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | Publicable |
 
 ## Línea para el índice del repositorio
 
 Copia esta fila en la tabla del `README.md` raíz:
 
 ```markdown
-| [Gandalf](skills/gandalf/) | El Hobbit, El Señor de los Anillos | Ficticio | Fan-work no oficial | 87/100 | ✅ Publicable |
+| [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | ✅ Publicable |
 ```
 
 ## Pendientes

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -26,7 +26,8 @@
       "license": "fan-work-no-oficial",
       "status": "publicado",
       "completed_at": "2026-12-10",
-      "score": 87
+      "score": 97,
+      "note": "Rehecho el 2026-12-15 (v1.1.0): 97/100 frente al 87/100 de la v1.0.0"
     },
     {
       "id": "sherlock-holmes",
@@ -167,6 +168,17 @@
       "status": "publicado",
       "completed_at": "2026-12-13",
       "score": 97
+    },
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "origin": "Historia de la computación",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-15",
+      "score": 100,
+      "note": "Primera nota perfecta del repositorio"
     }
   ]
 }

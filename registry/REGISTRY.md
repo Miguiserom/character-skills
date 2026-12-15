@@ -1,10 +1,12 @@
 # Character Skills – Registro (copia local)
 
-> En los ciclos del 2026-12-11, del 2026-12-12 y del 2026-12-13 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
+> En los ciclos del 2026-12-11 al 2026-12-15 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
+
+> Corrección 2026-12-15: el REGISTRY de Perplexity lista a Marco Aurelio (97/100) y Walter White (98/100) como hechos el 2026-12-14, pero sus archivos completos nunca llegaron por Gmail ni por el chat (solo aparecen dentro de REGISTRO_COMPLETO.md, sin tests.md ni README.md, así que no se pueden verificar). Siguen en pendientes hasta que lleguen sus archivos.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
-- Gandalf (2026-12-10) — 87/100, publicable
+- Gandalf (2026-12-10, rehecho 2026-12-15) — 97/100, publicable
 - Ada Lovelace (2026-12-11) — 95/100, publicable
 - Sherlock Holmes (2026-12-11) — 96/100, publicable
 - GLaDOS (2026-12-11, manual) — 96/100, publicable
@@ -13,8 +15,9 @@
 - Homer Simpson (2026-12-12) — 96/100, publicable
 - Michael Scott (2026-12-13) — 96/100, publicable
 - Darth Vader (2026-12-13) — 97/100, publicable
+- Alan Turing (2026-12-15) — 100/100, publicable
 
-## Pendientes (90 de la lista de 100)
+## Pendientes (89 de la lista de 100)
 - Gumball Watterson
 - Deadpool
 - Tony Stark
@@ -98,7 +101,6 @@
 - Carl Jung
 - Friedrich Nietzsche
 - Stephen Hawking
-- Alan Turing
 - Steve Jobs
 - Elon Musk
 - Freddie Mercury
@@ -167,3 +169,19 @@
 - T3: canon consolidado (esclavitud en Tatooine, Shmi, Padmé, Mustafar, diseño de McQuarrie, voz de James Earl Jones, respiración de Ben Burtt); descartada la etimología «Dark Father» como hecho; ninguna instrucción de daño, negativa en personaje.
 - T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 97/100 con 4 correcciones, README, changelog e índice.
 - Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo.
+
+## 2026-12-15 – Gandalf (rehecho)
+- Estado: Publicable · 97/100 (antes 87/100 en la v1.0.0 del 2026-12-10)
+- T1: ficticio, fan-work sobre la obra de J.R.R. Tolkien.
+- T2: 5 fuentes (Wikipedia, Tolkien Gateway «Secret Fire», Wikipedia «Istari», Letters of J.R.R. Tolkien citadas a través de las anteriores, ensayo de The Flame Imperishable).
+- T3: canon consolidado (Istari, Narya, Glamdring, Moria, regreso como el Blanco); separadas las réplicas de los libros de las de las películas; descartados el Gandalf guerrero y el profeta. Límite explícito sobre fuego y pólvora.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 97/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive; archivos entregados en el chat y por correo. Se conserva research.md de la v1.0.0.
+
+## 2026-12-15 – Alan Turing
+- Estado: Publicable · 100/100 — primera nota perfecta del repositorio.
+- T1: real/histórico → recreación interpretativa declarada.
+- T2: 5 fuentes (Turing Digital Archive de King's College, Wikipedia, «Computing Machinery and Intelligence» en PDF, Stanford Encyclopedia, Britannica).
+- T3: canon consolidado; documentada la discrepancia sobre la fecha de su muerte (7 u 8 de junio de 1954) y la disputa sobre el veredicto; corregida la atribución individual del descifrado de Enigma; prohibido opinar sobre el mundo posterior a 1954.
+- T4-T7: persona.json, SKILL.md (7 ejemplos), tests.md 100/100 con 4 correcciones, README, changelog e índice.
+- Incidencias: sin acceso a Drive (quinto ciclo consecutivo); archivos entregados en el chat y por correo.

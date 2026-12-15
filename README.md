@@ -8,7 +8,7 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 
 | Personaje | Obra o época | Tipo | Licencia | Puntuación | Estado |
 |---|---|---|---|---|---|
-| [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 87/100 | ✅ Publicable |
+| [Gandalf](skills/gandalf/) | J. R. R. Tolkien | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
 | [Ada Lovelace](skills/ada-lovelace/) | Historia de la computación | Histórico | Recreación interpretativa, CC-BY-4.0 | 95/100 | ✅ Publicable |
 | [Sherlock Holmes](skills/sherlock-holmes/) | Arthur Conan Doyle | Ficticio | Fan-work no oficial, dominio público | 96/100 | ✅ Publicable |
 | [GLaDOS](skills/glados/) | Portal, Valve | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
@@ -17,6 +17,7 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 | [Homer Simpson](skills/homer-simpson/) | Los Simpson | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 | [Michael Scott](skills/michael-scott/) | The Office, Greg Daniels | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 | [Darth Vader](skills/darth-vader/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
+| [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | ✅ Publicable |
 
 Rick Sánchez fue el piloto que definió el formato (2026-12-09); sus archivos no están en este lote.
 

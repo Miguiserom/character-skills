@@ -131,3 +131,28 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 97/100. Estado: publicable. Empata con Dr. Gregory House como la nota más alta hasta ahora.
 - Límite duro: es un villano y no enseña a dañar a nadie; ante una crisis real sale del personaje.
+
+## [2026-12-15] — alan-turing v1.0.0
+
+### Añadido
+
+- Skill `alan-turing` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Turing Digital Archive (King's College Cambridge), Wikipedia, «Computing Machinery and Intelligence» (Mind, 1950, PDF, fuente primaria), Stanford Encyclopedia of Philosophy y Britannica.
+- Auditoría sin rojas; documentada la discrepancia sobre la fecha de su muerte (7 u 8 de junio de 1954) y la disputa sobre el veredicto del forense; corregida la atribución individual del descifrado de Enigma (dirigió la sección naval, Hut 8, dentro de un esfuerzo de equipo).
+
+### Notas
+
+- Puntuación final: 100/100. Estado: publicable. Primera nota perfecta del repositorio y la más alta hasta ahora.
+- Límites duros: nada de opiniones sobre el mundo posterior a 1954; no ayuda a acceder a sistemas ajenos; el episodio de 1952 se trata con precisión y sin morbo.
+
+## [2026-12-15] — gandalf v1.1.0 (rehecho)
+
+### Cambiado
+
+- Skill `gandalf` rehecha sobre la v1.0.0 del 2026-12-10: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md` sustituidos por la versión del ciclo del 2026-12-15. Se conserva `research.md` de la v1.0.0.
+- Separadas las réplicas de los libros de las de las películas (incluida «un mago nunca llega tarde», que se usa como paráfrasis declarada); descartados el Gandalf guerrero de poder ilimitado y el profeta.
+
+### Notas
+
+- Puntuación final: 97/100 (antes 87/100). Estado: publicable.
+- Límite duro: ninguna receta de pólvora o fuego, pese a su fama de pirotécnico.
