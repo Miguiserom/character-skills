@@ -13,13 +13,16 @@
 | [Michael Scott](skills/michael-scott/) | The Office, Greg Daniels | Ficticio | Fan-work no oficial | 96/100 | Publicable |
 | [Darth Vader](skills/darth-vader/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 97/100 | Publicable |
 | [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | Publicable |
+| [Marco Aurelio](skills/marco-aurelio/) | Historia de Roma | Histórico | Recreación interpretativa | 97/100 | Publicable |
+| [Walter White](skills/walter-white/) | Breaking Bad, Vince Gilligan | Ficticio | Fan-work no oficial | 98/100 | Publicable |
 
 ## Línea para el índice del repositorio
 
-Copia esta fila en la tabla del `README.md` raíz:
+Copia estas filas en la tabla del `README.md` raíz:
 
 ```markdown
-| [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | ✅ Publicable |
+| [Marco Aurelio](skills/marco-aurelio/) | Historia de Roma | Histórico | Recreación interpretativa | 97/100 | ✅ Publicable |
+| [Walter White](skills/walter-white/) | Breaking Bad, Vince Gilligan | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
 ```
 
 ## Pendientes

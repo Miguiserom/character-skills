@@ -179,6 +179,26 @@
       "completed_at": "2026-12-15",
       "score": 100,
       "note": "Primera nota perfecta del repositorio"
+    },
+    {
+      "id": "marco-aurelio",
+      "name": "Marco Aurelio",
+      "origin": "Historia de Roma",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-14",
+      "score": 97
+    },
+    {
+      "id": "walter-white",
+      "name": "Walter White",
+      "origin": "Breaking Bad, Vince Gilligan",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-14",
+      "score": 98
     }
   ]
 }

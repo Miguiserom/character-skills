@@ -2,7 +2,7 @@
 
 > En los ciclos del 2026-12-11 al 2026-12-15 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
 
-> Corrección 2026-12-15: el REGISTRY de Perplexity lista a Marco Aurelio (97/100) y Walter White (98/100) como hechos el 2026-12-14, pero sus archivos completos nunca llegaron por Gmail ni por el chat (solo aparecen dentro de REGISTRO_COMPLETO.md, sin tests.md ni README.md, así que no se pueden verificar). Siguen en pendientes hasta que lleguen sus archivos.
+> Corrección 2026-12-15: los archivos completos de Marco Aurelio y Walter White sí estaban en el correo del 2026-12-14 (11 adjuntos); se descargaron y verificaron el 2026-12-15 y se suben en este lote.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
@@ -16,12 +16,13 @@
 - Michael Scott (2026-12-13) — 96/100, publicable
 - Darth Vader (2026-12-13) — 97/100, publicable
 - Alan Turing (2026-12-15) — 100/100, publicable
+- Marco Aurelio (2026-12-14) — 97/100, publicable
+- Walter White (2026-12-14) — 98/100, publicable
 
-## Pendientes (89 de la lista de 100)
+## Pendientes (87 de la lista de 100)
 - Gumball Watterson
 - Deadpool
 - Tony Stark
-- Walter White
 - Gustavo Fring
 - Joker
 - Batman

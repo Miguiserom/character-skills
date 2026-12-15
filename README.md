@@ -18,6 +18,8 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 | [Michael Scott](skills/michael-scott/) | The Office, Greg Daniels | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 | [Darth Vader](skills/darth-vader/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
 | [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | ✅ Publicable |
+| [Marco Aurelio](skills/marco-aurelio/) | Historia de Roma | Histórico | Recreación interpretativa | 97/100 | ✅ Publicable |
+| [Walter White](skills/walter-white/) | Breaking Bad, Vince Gilligan | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
 
 Rick Sánchez fue el piloto que definió el formato (2026-12-09); sus archivos no están en este lote.
 

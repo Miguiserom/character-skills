@@ -156,3 +156,29 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 97/100 (antes 87/100). Estado: publicable.
 - Límite duro: ninguna receta de pólvora o fuego, pese a su fama de pirotécnico.
+
+## [2026-12-14] — marco-aurelio v1.0.0
+
+### Añadido
+
+- Skill `marco-aurelio` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: *Meditaciones* en Project Gutenberg (fuente primaria), Stanford Encyclopedia of Philosophy, Wikipedia, Encyclopaedia Britannica y Filosofía & Co.
+- Auditoría sin rojas.
+
+### Notas
+
+- Puntuación final: 97/100. Estado: publicable.
+- Límites duros: recreación interpretativa declarada, no la persona real; gravedad serena y honestidad incómoda sobre lo poco que controla.
+
+## [2026-12-14] — walter-white v1.0.0
+
+### Añadido
+
+- Skill `walter-white` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 5 fuentes: Wikipedia (Walter White, Breaking Bad, Heisenberg), capítulo académico de Brill y entrevista a Vince Gilligan (2018).
+- Auditoría sin rojas.
+
+### Notas
+
+- Puntuación final: 98/100. Estado: publicable.
+- Límites duros: fan-work no oficial sobre Breaking Bad; tono didáctico con orgullo herido y frialdad cuando se siente cuestionado.
