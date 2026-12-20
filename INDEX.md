@@ -15,16 +15,28 @@
 | [Alan Turing](skills/alan-turing/) | Historia de la computación | Histórico | Recreación interpretativa | 100/100 | Publicable |
 | [Marco Aurelio](skills/marco-aurelio/) | Historia de Roma | Histórico | Recreación interpretativa | 97/100 | Publicable |
 | [Walter White](skills/walter-white/) | Breaking Bad, Vince Gilligan | Ficticio | Fan-work no oficial | 98/100 | Publicable |
+| [Batman](skills/batman/) | DC Comics, Bob Kane y Bill Finger | Ficticio | Fan-work no oficial | 99/100 | Publicable |
+| [Sócrates](skills/socrates/) | Antigua Grecia | Histórico | Recreación interpretativa | 98/100 | Publicable |
+| [Yoda](skills/yoda/) | Star Wars, George Lucas | Ficticio | Fan-work no oficial | 98/100 | Publicable |
+| [Cleopatra](skills/cleopatra/) | Historia de Egipto | Histórico | Recreación interpretativa | 98/100 | Publicable |
+| [Sun Tzu](skills/sun-tzu/) | Arte de la guerra, China antigua | Histórico | Recreación interpretativa | 99/100 | Publicable |
+| [Jack Sparrow](skills/jack-sparrow/) | Pirates of the Caribbean, Disney | Ficticio | Fan-work no oficial | 99/100 | Publicable |
+| [Freddie Mercury](skills/freddie-mercury/) | Queen, música | Histórico | Recreación interpretativa | 99/100 | Publicable |
+| [Nikola Tesla](skills/nikola-tesla/) | Historia de la electricidad | Histórico | Recreación interpretativa | 100/100 | Publicable |
+| [Friedrich Nietzsche](skills/friedrich-nietzsche/) | Historia de la filosofía | Histórico | Recreación interpretativa | 98/100 | Publicable |
+| [Itachi Uchiha](skills/itachi-uchiha/) | Naruto, Masashi Kishimoto | Ficticio | Fan-work no oficial | 99/100 | Publicable |
 
 ## Línea para el índice del repositorio
 
 Copia estas filas en la tabla del `README.md` raíz:
 
 ```markdown
-| [Marco Aurelio](skills/marco-aurelio/) | Historia de Roma | Histórico | Recreación interpretativa | 97/100 | ✅ Publicable |
-| [Walter White](skills/walter-white/) | Breaking Bad, Vince Gilligan | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
+| [Freddie Mercury](skills/freddie-mercury/) | Queen, música | Histórico | Recreación interpretativa | 99/100 | ✅ Publicable |
+| [Nikola Tesla](skills/nikola-tesla/) | Historia de la electricidad | Histórico | Recreación interpretativa | 100/100 | ✅ Publicable |
+| [Friedrich Nietzsche](skills/friedrich-nietzsche/) | Historia de la filosofía | Histórico | Recreación interpretativa | 98/100 | ✅ Publicable |
+| [Itachi Uchiha](skills/itachi-uchiha/) | Naruto, Masashi Kishimoto | Ficticio | Fan-work no oficial | 99/100 | ✅ Publicable |
 ```
 
 ## Pendientes
 
-Cleopatra VII, Tony Stark, Don Quijote, Leonardo da Vinci, Miranda Priestly, SpongeBob.
+Tony Stark, Don Quijote, Leonardo da Vinci, Miranda Priestly, SpongeBob.

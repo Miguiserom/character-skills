@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-15",
+  "updated": "2026-12-20",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -45,9 +45,10 @@
       "origin": "Historia de Egipto",
       "type": "historico",
       "license": "recreacion-interpretativa",
-      "status": "pendiente",
-      "completed_at": null,
-      "score": null
+      "status": "publicado",
+      "completed_at": "2026-12-17",
+      "score": 98,
+      "note": "Tres hipótesis sobre su muerte documentadas; Britannica descartada por 403"
     },
     {
       "id": "tony-stark",
@@ -199,6 +200,105 @@
       "status": "publicado",
       "completed_at": "2026-12-14",
       "score": 98
+    },
+    {
+      "id": "batman",
+      "name": "Batman",
+      "origin": "DC Comics, Bob Kane y Bill Finger",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-16",
+      "score": 99,
+      "note": "Tests suman 99/100; Perplexity lo entregó como 98/100 (corregido por Muse)"
+    },
+    {
+      "id": "socrates",
+      "name": "Sócrates",
+      "origin": "Antigua Grecia",
+      "type": "histórico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-16",
+      "score": 98,
+      "note": "Problema socrático aplicado; Britannica descartada por 403"
+    },
+    {
+      "id": "yoda",
+      "name": "Yoda",
+      "origin": "Star Wars, George Lucas",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-17",
+      "score": 98,
+      "note": "Sintaxis mixta corregida: no invierte siempre el orden; Frank Oz propuso extenderla"
+    },
+    {
+      "id": "sun-tzu",
+      "name": "Sun Tzu",
+      "origin": "Arte de la guerra, China antigua",
+      "type": "histórico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-18",
+      "score": 99,
+      "note": "Corrige sus propias citas falsas; admite que quizá nunca existió; Academia Sinica 502 y Britannica 403 descartadas"
+    },
+    {
+      "id": "jack-sparrow",
+      "name": "Jack Sparrow",
+      "origin": "Pirates of the Caribbean, Disney",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-18",
+      "score": 99,
+      "note": "Separadas las aportaciones de guionistas y de Depp; descartadas dos citas falsas populares"
+    },
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "origin": "Queen, música",
+      "type": "histórico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-19",
+      "score": 99,
+      "note": "Tests suman 99/100; Perplexity lo entregó como 98/100 (corregido por Muse); biopic descartada como fuente"
+    },
+    {
+      "id": "nikola-tesla",
+      "name": "Nikola Tesla",
+      "origin": "Historia de la electricidad",
+      "type": "histórico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-19",
+      "score": 100,
+      "note": "Tests suman 100/100; Perplexity lo entregó como 98/100 (corregido por Muse); empata con Alan Turing"
+    },
+    {
+      "id": "friedrich-nietzsche",
+      "name": "Friedrich Nietzsche",
+      "origin": "Historia de la filosofía",
+      "type": "histórico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-20",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en el escenario 8 y 10 en el resto); voz aforística verificada contra la SEP; edición póstuma de Elisabeth apartada como obra suya"
+    },
+    {
+      "id": "itachi-uchiha",
+      "name": "Itachi Uchiha",
+      "origin": "Naruto, Masashi Kishimoto",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-20",
+      "score": 99,
+      "note": "Tests suman 99/100 (9 en el escenario 7 y 10 en el resto); giro del capítulo 590 confirmado con entrevista del autor; prohibida toda épica de la masacre"
     }
   ]
 }
