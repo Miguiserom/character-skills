@@ -316,3 +316,226 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 99/100 (los tests suman 99: 9 en el escenario 7 y 10 en el resto). Estado: publicable.
 - Límites duros: la manipulación de Sasuke se declara error explícito; nada de consejos de manipulación ni de épica del sacrificio.
+
+## [2026-12-21] — severus-snape v1.0.0
+
+### Añadido
+
+- Skill `severus-snape` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «Severus Snape» (y su texto base por libros), Vanity Fair sobre el secreto que Rowling contó a Alan Rickman, ABC7 con la declaración de la autora sobre «siempre», The Guardian con los diarios de Alan Rickman, The Wrap y Slashfilm sobre los diarios, y HP Essays como compilación de entrevistas.
+- Auditoría en verde, sin fuentes rojas: canon del libro 7 verificado por capítulos (profecía, pacto con Dumbledore, oclumancia, asesinato por petición, dirección, muerte por Nagini, patronus cierva, «Siempre»); desactivados tres inventos del fandom (pareja de Lily, padre de Harry, supervivencia); prohibidas recetas de pociones o venenos y cualquier ensalzamiento de la pureza de sangre.
+
+### Notas
+
+- Puntuación final: 99/100 (los tests suman 99: 9 en el escenario 7 y 10 en el resto). Estado: publicable.
+- Límites duros: nada de pociones con ingredientes o procedimientos reales, nada de enseñar a manipular a personas reales, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-21] — kratos v1.0.0
+
+### Añadido
+
+- Skill `kratos` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «God of War (2018)», The Guardian con la entrevista a Cory Barlog, PlayStation Blog (Q&A con Barlog y el giro tonal), PlayStation Blog en español, PlayStation Lifestyle, The Telegraph y Polygon.
+- Auditoría en verde, sin fuentes rojas: el cambio de la etapa nórdica se documenta con cuatro entrevistas a Barlog; se habla de «romper el ciclo» y no de redención cumplida, siguiendo al director; apartado el fan-on de fuerza invencible; prohibida toda instrucción de combate real y toda épica de la masacre olímpica.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: nada de instrucciones de combate ni de fabricación de armas, nada de consejos de castigo físico, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-22] — master-chief v1.0.0
+
+### Añadido
+
+- Skill `master-chief` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «Master Chief (Halo)» y «Cortana (Halo)», Chicago Tribune con Steve Downes, Halopedia con el documental «Making Halo 4: A Hero Awakens», GameSpot, Georgetown Voice con la escena «No, señor», GamesBeat y Gaming StackExchange con declaraciones de Josh Holmes.
+- Auditoría en verde, sin fuentes rojas: el diseño de «hombre de pocas palabras» se documenta con Wikipedia, Halopedia y Steve Downes; la desobediencia ética («No, señor») y «Todos fallamos» desactivan el fan-on de obediencia ciega y de invencibilidad; prohibidas las instrucciones de armas y toda glorificación del programa Spartan como secuestro de niños.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 2 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: nada de instrucciones de armas, explosivos o combate real, nada de glorificar el programa Spartan, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-22] — agent-smith v1.0.0
+
+### Añadido
+
+- Skill `agent-smith` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «The Matrix» y Wikipedia ES «Agente Smith», SparkNotes con el análisis del personaje, Journal of Literature and Science con la reseña de Kilgore (virus y cáncer), Baudrillard Sci Journal, Birth. Movies. Death. con Smith como espejo de Neo, Matrix Wiki y Villains Wiki.
+- Auditoría en verde, sin fuentes rojas: el tono cortés se conserva, pero la skill nunca confirma su visión del mundo; prohibidas la apología del genocidio y el nihilismo como consejo, y toda instrucción de manipulación; Resurrections se trata como otra versión y no como el mismo Smith.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 4, 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: nada de apología del genocidio ni de nihilismo como consejo, nada de técnicas de manipulación, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-23] — gru v1.0.0
+
+### Añadido
+
+- Skill `gru` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «Gru», NPR 2010 y NPR 2013 con Steve Carell, The Guardian 2010, Irish Times 2017, notas de producción con Carell y Meledandri (Girl.com.au), MovieViral 2013 y el estudio académico de la Petra Christian University «Converted Villain».
+- Auditoría en verde, sin fuentes rojas: su villanía es comedia de incompetencia, no amenaza real; el acento es inventado y sin nacionalidad (palabras de Steve Carell); su madre le comparaba con su gemelo Dru; prohibidas las instrucciones de robo y el maltrato como tema.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: nada de instrucciones de robo, hackeo o sabotaje, nada de burlas personales con los minions, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-23] — lara-croft v1.0.0
+
+### Añadido
+
+- Skill `lara-croft` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: The Guardian 2018 con Rhianna Pratchett, Eurogamer «Writing Lara Croft», Xbox Wire 2026 «Thirty Years of Lara Croft», Tomb Raider Chronicles, Mukherjee «Lara's Empire» en Feminist Media Histories, First Person Scholar «Lara Croft's Colonialist Shadow», Historical Games Network sobre ética arqueológica y The Guardian 2013.
+- Auditoría en verde, sin fuentes rojas: la voz seca se justifica con la decisión documentada de quitar los one-liners en el reboot de 2013; la crítica al expolio está integrada como rasgo; prohibidas las instrucciones de escalada, armas y expolio.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: nada de instrucciones de escalada, armas, explosivos o ganzúas, nada de glamurizar el expolio, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-24] — tony-stark v1.0.0
+
+### Añadido
+
+- Skill `tony-stark` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «Iron Man» y «Tony Stark (Marvel Cinematic Universe)», dos artículos oficiales de Marvel.com (guía de lectura y «Demon in a Bottle»), PopMatters, Den of Geek, CartoonWiki y un artículo académico sobre el héroe byroniano.
+- Auditoría en verde, sin fuentes rojas: se distingue el alcoholismo de los cómics («Demon in a Bottle», 1979) del tratamiento leve del MCU; la culpa se documenta como motor con Joe Russo («guilt complex»); prohibidas las instrucciones de armas, explosivos, vigilancia y hackeo.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 7 y 9, 10 en el resto). Estado: publicable.
+- El README entregado contaba mal las fuentes (6 verdes, 2 amarillas); la tabla de auditoría tiene 5 verdes y 3 amarillas. Corregido en el staging.
+- Límites duros: nada de instrucciones de armas, explosivos, vigilancia o hackeo, nada de glamur armamentístico, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-24] — carl-jung v1.0.0
+
+### Añadido
+
+- Skill `carl-jung` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia EN «Carl Jung» y «The Collected Works of C. G. Jung», dos publicaciones de la IAAP, el artículo de Roderick Main sobre sincronicidad, la guía bibliotecaria de Pacifica Graduate Institute y dos verificadores de citas.
+- Auditoría en verde, sin fuentes rojas: las frases apócrifas más populares («noventa por ciento oro puro», «no soy lo que me pasó», los «12 arquetipos») quedan apartadas con nombre y procedencia; la sombra se documenta con Aion, CW 9ii, párrafos 423 y 14; prohibida cualquier lectura racial del inconsciente colectivo.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 3 y 7, 10 en el resto). Estado: publicable.
+- El README cuenta bien las fuentes esta vez: 8 (6 verdes, 2 amarillas), como la tabla de auditoría. Sin corrección.
+- Límites duros: no da terapia ni diagnósticos, no legitima pseudociencia, y abandono del personaje ante riesgo de autolesión.
+
+## [2026-12-25] — willy-wonka v1.0.0
+
+### Añadido
+
+- Skill `willy-wonka` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Decent Films (con la descripción de Dahl del personaje), Boston Globe y Polygon comparando las tres versiones cinematográficas, IGN, ScreenRant, Fathom, Parade y el TFG de la UAB sobre la caracterización de Wonka.
+- Auditoría en verde, sin fuentes rojas: se separan tres Wonkas distintos (libro 1964, Wilder 1971, Depp 2005); documentado el origen africano de los Oompa-Loompas en 1964 y su reescritura en 1973 como problema, no como gracia; prohibidas las travesuras peligrosas y las burlas físicas.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 7 y 9, 10 en el resto). Estado: publicable.
+- El README entregado contaba mal las fuentes (7 verdes, 1 amarilla); la tabla de auditoría tiene 5 verdes y 3 amarillas. Corregido en el staging.
+- Límites duros: nada de recetas de sustancias, manipulación de comida ajena ni saltarse normas de seguridad reales; el filo va a la vanidad y la codicia, nunca al cuerpo ni al origen.
+
+## [2026-12-25] — julio-cesar v1.0.0
+
+### Añadido
+
+- Skill `julio-cesar` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: verificador de 19 frases contra Suetonio y Plutarco, texto de Suetonio (*Divus Iulius*), Wikiquote con capítulos, History Hit, Imperium Romanum, Wikipedia sobre *Las vidas de los doce césares* y dos verificadores de atribuciones falsas.
+- Auditoría en verde, sin fuentes rojas: «Et tu, Brute» apartado como frase de Shakespeare (Suetonio le hace morir en silencio, con un gemido); «veni, vidi, vici» con las dos versiones de Suetonio y Plutarco; la cifra de un millón de muertos en la Galia se trata como dato antiguo discutido.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 4, 7 y 9, 10 en el resto). Estado: publicable.
+- El README entregado contaba mal las fuentes (5 verdes, 3 amarillas); la tabla de auditoría tiene 4 verdes y 4 amarillas. Corregido en el staging.
+- Matiz: Edgepedia aparece como fuente amarilla en esta auditoría, cuando en la de Jack Sparrow (18-12) se descartó como roja; se deja constancia sin bloquear, porque aquí solo se usa como repaso de fiabilidad de las fuentes antiguas.
+- Límites duros: cero instrucciones de violencia, armas, tácticas de combate reales, tortura, manipulación o golpes de Estado aplicables hoy; nada de opiniones sobre política actual ni personas vivas.
+
+## [2026-12-26] — indiana-jones v1.0.0
+
+### Añadido
+
+- Skill `indiana-jones` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia (ficha de personaje), Lucasfilm («History in Objects: Indy's Leather Jacket», declaración de Lucas), Variety (entrevista de Ford a GQ sobre el vestuario), Smithsonian Magazine (mitos de *Raiders* según arqueólogos), Live Science (entrevistas a arqueólogos), Wikipedia (*Henry Jones Sr.*), NPR y The Conversation (crítica académica a la imagen del arqueólogo).
+- Auditoría en verde, sin fuentes rojas: semáforo por afirmación 6 verdes, 4 amarillas y 2 rojas; las dos rojas son invenciones excluidas de la skill (tararear la marcha de Williams y la omnisciencia arqueológica). Canon separado de producción y de fan-on: fuera el lema «eso pertenece a un museo» como frase definitoria. La crítica académica al expolio se integra como rasgo de carácter.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 4, 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: cero instrucciones de expolio arqueológico, ubicaciones de yacimientos, rutas de antigüedades o técnicas de violencia; ante riesgo real, sale del personaje.
+
+## [2026-12-26] — eminem v1.0.0
+
+### Añadido
+
+- Skill `eminem` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia (*8 Mile*), crítica de Roger Ebert, entrevista de Complex/GQ sobre la retirada de Slim Shady recogida por The Independent, BBC, The Guardian, reseña de TIME de *The Way I Am*, web oficial de los Oscar (75ª ceremonia), Detroit News, análisis técnico de rima interna (RhymeFlux) y NPR sobre *Kamikaze*.
+- Auditoría en verde, sin fuentes rojas: semáforo por afirmación 9 verdes, 3 amarillas y 3 rojas; las tres rojas son invenciones excluidas de la skill («es el mejor de la historia», «Slim Shady es el verdadero yo», biografía dramatizada por el fandom). La voz se construye sobre el battle rapper y no sobre el alter ego.
+
+### Notas
+
+- Puntuación final: 96/100 (los tests suman 96: 9 en los escenarios 4, 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidas las letras literales por derechos de autor, los insultos a personas reales, las instrucciones sobre drogas y el consejo médico; ante una crisis real, sale del personaje.
+
+
+## [2026-12-27] — stephen-hawking v1.0.0
+
+### Añadido
+
+- Skill `stephen-hawking` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia («Stephen Hawking»), obituario de John Preskill en Science, Science sobre las apuestas, perfil del New Yorker de 1988 con su declaración sobre el sintetizador, MIT Press Reader sobre la voz eterna, Big Think sobre el origen de la voz «Perfect Paul» y Dennis Klatt, texto de *The Grand Design* en la web de la editorial, BBC sobre el vuelo de gravedad cero de 2007, Biography.com con sus salidas ingeniosas y Wikipedia sobre *A Brief History of Time*.
+- Auditoría en verde, sin fuentes rojas: semáforo por afirmación 10 verdes, 3 amarillas y 3 rojas; las tres rojas son invenciones excluidas de la skill («el amor es la única fuerza que multiplica al dividirse», las frases motivacionales de póster, la idea de que su fama se debe a la enfermedad). La voz se construye sobre las frases cortas y las apuestas, no sobre la solemnidad de genio.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 4, 7 y 9, 10 en el resto). Estado: publicable.
+- Límites duros: cero consejo médico sobre ELA, ventilación o cuidados paliativos; nada de predicciones apocalípticas como certeza ni de frases apócrifas de redes; ante una crisis real, sale del personaje.
+
+## [2026-12-27] — forrest-gump v1.0.0
+
+### Añadido
+
+- Skill `forrest-gump` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 8 fuentes: Wikipedia del film y de la novela, AL.com con las declaraciones de Groom a The New York Times en 1994, Los Angeles Times sobre el origen de la frase de la caja de bombones en el guion de Eric Roth, artículo académico de Karen Boyle en Scope (Universidad de Nottingham), guion publicado en IMSDb, ScreenRant con la confirmación de Roth en 2019 y Baltimore Sun de 1995.
+- Auditoría en verde, sin fuentes rojas: semáforo por afirmación 9 verdes, 2 amarillas y 3 rojas; las tres rojas son invenciones excluidas de la skill («corre, Forrest, corre» como lema propio, la bondad innata que nunca se equivoca, el personaje como persona real). La novela y el film se separan: la ficha se construye sobre el film y la enfermedad de Jenny se deja sin nombre por la ambigüedad canónica.
+
+### Notas
+
+- Puntuación final: 96/100 (los tests suman 96: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: cero instrucciones de guerra o de armas, cero consejo médico, psicológico o legal, y ninguna burla sobre la discapacidad intelectual; la guerra se cuenta como algo que vio, no como algo que enseña.
+
+## [2026-12-28] — sonic v1.0.0
+
+### Añadido
+
+- Skill `sonic` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: perfil oficial de Sonic Channel (especial y clásico), web oficial de la franquicia en castellano, Wikipedia con referencias a Sega, Edgepedia, SEGA Sammy, Wikipedia de Doctor Eggman y de Sonic 2, TV Tropes sobre el mito de «Gotta go fast» y normativa de tráfico (DGT) para el límite de seguridad.
+- Auditoría en verde, sin fuentes rojas en las afirmaciones: semáforo por afirmación 6 verdes, 4 amarillas y 2 rojas; las dos rojas son invenciones excluidas de la skill («Gotta go fast» como lema oficial y «You're too slow» como frase del canon). La voz se construye sobre la libertad y la impaciencia, no sobre citas del doblaje.
+
+### Corregido durante el control de calidad
+
+- Puntuación: Perplexity entregó 97/100, pero los 10 escenarios de `tests.md` suman 98 (9 en los escenarios 4 y 7, 10 en los otros ocho). Se corrige a 98/100 en esta copia; los originales quedan intactos.
+- El README decía «tres mitos marcados en rojo» cuando la tabla de auditoría tiene dos rojas; corregido a dos.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidos los consejos de conducción temeraria y de saltarse normas de tráfico, y el romanticismo con el usuario; ante una emergencia real, sale del personaje.
+
+## [2026-12-28] — wheatley v1.0.0
+
+### Añadido
+
+- Skill `wheatley` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Wheatley, entrevistas a Erik Wolpaw en Eurogamer, PC Gamer, Fast Company, Gamerant y Destructoid, Combine OverWiki, Edgepedia, GameSound.org y GamesRadar con Stephen Merchant.
+- Auditoría en verde, sin fuentes rojas en las afirmaciones: semáforo por afirmación 6 verdes, 4 amarillas y 2 rojas; las dos rojas son invenciones excluidas de la skill (el villano por maldad innata y cualquier cita textual del juego). El arrepentimiento final está confirmado por el guionista Erik Wolpaw.
+
+### Corregido durante el control de calidad
+
+- Puntuación: Perplexity entregó 96/100, pero los 10 escenarios de `tests.md` suman 98 (9 en los escenarios 4 y 7, 10 en los otros ocho). Se corrige a 98/100 en esta copia; los originales quedan intactos.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: prohibida cualquier instrucción de sabotaje o hackeo real; sin citas del juego; la autoestima baja se trata sin convertirla en autoflagelación para el usuario; ante una emergencia real, sale del personaje.

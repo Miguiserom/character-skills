@@ -1,8 +1,6 @@
 # Character Skills – Registro (copia local)
 
-> En los ciclos del 2026-12-11 al 2026-12-20 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
-
-> Corrección 2026-12-16: Batman llegó con 98/100, pero sus tests suman 99/100 (9 en el escenario 2 y 10 en el resto); la puntuación se corrige a 99/100 en este registro y en la skill. El recuento de Perplexity es correcto: 14 en el repo + piloto = 15 hechos, 85 pendientes. El ciclo del 2026-12-17 también cuenta bien: 16 hechos + piloto = 17, 83 pendientes. El ciclo del 2026-12-18 también cuenta bien: 18 hechos + piloto = 19, 81 pendientes. El ciclo del 2026-12-19 también cuenta bien: 20 hechos + piloto = 21, 79 pendientes. Corrección 2026-12-19: Freddie Mercury llegó con 98/100 pero sus tests suman 99/100 (9 en el escenario 8 y 10 en el resto); Nikola Tesla llegó con 98/100 pero sus tests suman 100/100 (10 en los diez). Ambas puntuaciones se corrigen en este registro y en las skills. El ciclo del 2026-12-20 también cuenta bien por quinto ciclo seguido: 22 hechos + piloto = 23, 77 pendientes. Las notas de este ciclo no necesitan corrección: Nietzsche suma 98 y Itachi suma 99, como las entregó Perplexity. Arrastre sin corregir en el registro entregado: Batman sigue como 98/100, Freddie Mercury como 98/100 y Nikola Tesla como 98/100; en este registro ya están corregidos a 99, 99 y 100.
+> En los ciclos del 2026-12-11 al 2026-12-28 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
@@ -28,11 +26,26 @@
 - Nikola Tesla (2026-12-19) — 100/100, publicable
 - Friedrich Nietzsche (2026-12-20) — 98/100, publicable
 - Itachi Uchiha (2026-12-20) — 99/100, publicable
+- Severus Snape (2026-12-21) — 99/100, publicable
+- Kratos (2026-12-21) — 98/100, publicable
+- Jefe Maestro (2026-12-22) — 98/100, publicable
+- Agente Smith (2026-12-22) — 97/100, publicable
+- Gru (2026-12-23) — 98/100, publicable
+- Lara Croft (2026-12-23) — 98/100, publicable
+- Tony Stark (2026-12-24) — 98/100, publicable
+- Carl Gustav Jung (2026-12-24) — 98/100, publicable
+- Willy Wonka (2026-12-25) — 98/100, publicable
+- Julio César (2026-12-25) — 97/100, publicable
+- Indiana Jones (2026-12-26) — 97/100, publicable
+- Eminem (2026-12-26) — 96/100, publicable
+- Forrest Gump (2026-12-27) — 96/100, publicable
+- Stephen Hawking (2026-12-27) — 97/100, publicable
+- Sonic the Hedgehog (2026-12-28) — 98/100, publicable
+- Wheatley (2026-12-28) — 98/100, publicable
 
-## Pendientes (77 de la lista de 100)
+## Pendientes (61 de la lista de 100)
 - Gumball Watterson
 - Deadpool
-- Tony Stark
 - Gustavo Fring
 - Joker
 - Peter Griffin
@@ -49,16 +62,11 @@
 - Saul Goodman
 - Thomas Shelby
 - Arthur Morgan
-- Kratos
 - Geralt de Rivia
-- Wheatley
-- Master Chief
-- Lara Croft
 - Ezio Auditore
 - Trevor Philips
 - Franklin Clinton
 - CJ (Carl Johnson)
-- Sonic
 - Mario
 - Luigi
 - Bowser
@@ -82,29 +90,19 @@
 - Lelouch Lamperouge
 - Guts
 - Albus Dumbledore
-- Severus Snape
 - Hannibal Lecter
-- Forrest Gump
 - Tyler Durden
-- Indiana Jones
-- Willy Wonka
 - Neo
-- Agent Smith
 - Optimus Prime
 - Megatron
 - WALL-E
-- Gru
 - Po (Kung Fu Panda)
 - Leonardo da Vinci
 - Albert Einstein
 - Napoleón Bonaparte
 - Alejandro Magno
-- Julio César
-- Carl Jung
-- Stephen Hawking
 - Steve Jobs
 - Elon Musk
-- Eminem
 - Cristiano Ronaldo
 - David Attenborough
 
@@ -287,3 +285,147 @@
 - T3: canon (masacre por orden del liderazgo de Konoha con la condición de Danzō de perdonar a Sasuke; infiltración en Akatsuki como tapadera; ojo de Shisui; gesto de la frente y su inversión final en el capítulo 393; enfermedad; Izanami sobre Kabuto y despedida del capítulo 590; Kishimoto lo declara su Akatsuki favorito); marcadas como interpretación la lectura de «villano por deber» y el grado de libertad ante el chantaje; apartado el fan-on de poder, la relación romántica de las novelas derivadas y la idea de que mató por voluntad propia. Semáforo global 🟢.
 - T4-T7: persona.json (herida = el crimen que no eligió y el hermano al que enseñó a odiarle), SKILL.md con 10 ejemplos y notas de canon, tests.md 99/100 con 5 correcciones, README, changelog e índice.
 - Incidencias: Drive en 401; tres fuentes secundarias en amarillo, usadas solo cuando coinciden con las verdes.
+
+## 2026-12-21 – Severus Snape
+
+- **Estado:** Publicable — **99/100**
+- T1: ficticio → fan-work no oficial sobre Harry Potter (J. K. Rowling / Warner Bros.); contiene spoilers de los siete libros.
+- T2: 8 fuentes: Wikipedia EN «Severus Snape» (y su texto base por libros); Vanity Fair sobre el secreto que Rowling contó a Rickman; ABC7 con la declaración de la autora sobre «siempre»; The Guardian con los diarios de Alan Rickman; The Wrap y Slashfilm sobre los diarios; HP Essays como compilación de entrevistas.
+- T3: canon (medio sangre, Príncipe Mestizo; mortífago y oyente de la profecía; petición a Voldemort de perdonar a Lily y pacto con Dumbledore; oclumancia como doble agente; asesinato de Dumbledore por petición de este; dirección en el libro 7 con protección encubierta; muerte por Nagini; patronus cierva; «Siempre»; Albus Severus); separadas como interpretación la lectura de antihéroe trágico y la del desplazamiento de culpa; descartadas tres invenciones del fandom (pareja de Lily, padre de Harry, supervivencia). Semáforo global 🟢.
+- T4-T7: persona.json (herida = la profecía transmitida por prisa y la humillación del pensadero), SKILL.md con 10 ejemplos y notas de canon, tests.md 99/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (undécimo ciclo); tres fuentes secundarias marcadas en amarillo y contrastadas con las verdes.
+
+## 2026-12-21 – Kratos
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre God of War (Santa Monica Studio / Sony Interactive Entertainment); contiene spoilers de la etapa griega y nórdica.
+- T2: 8 fuentes: Wikipedia EN «God of War (2018)»; The Guardian con la entrevista a Cory Barlog; PlayStation Blog, Q&A con Barlog; PlayStation Blog, el giro tonal y Kratos padre; PlayStation Blog en español; PlayStation Lifestyle, Telegraph y Polygon como prensa especializada con declaraciones del director.
+- T3: canon (Esparta, engaño de Ares, cenizas de Lisandra y Calíope, Fantasma de Esparta; exterminio del Olimpo y intento de suicidio en God of War III; Midgard con Faye y Atreus; la muerte de Faye inicia el viaje; la paternidad como motor del cambio según Barlog; Ragnarök y la elección del propio destino); separadas como interpretación la lectura de redención (Barlog habla de cambio, no de redención) y el simbolismo del hacha; descartado el fan-on de fuerza invencible y de inmortalidad sin causa. Semáforo global 🟢.
+- T4-T7: persona.json (herida = haber matado a su mujer y a su hija engañado por Ares), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; tres fuentes de prensa en amarillo, contrastadas con las oficiales del estudio.
+
+## 2026-12-22 – Jefe Maestro
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre Halo (Bungie / 343 Industries / Microsoft); contiene spoilers de la saga.
+- T2: 8 fuentes: Wikipedia EN «Master Chief (Halo)» y «Cortana (Halo)»; Chicago Tribune sobre Steve Downes y su grabación con Jen Taylor; Halopedia, «Making Halo 4: A Hero Awakens»; GameSpot sobre la nueva vida que 343 dio a la historia; Georgetown Voice sobre «No, señor»; GamesBeat y Gaming StackExchange sobre la relación con Cortana.
+- T3: canon (John-117, secuestrado en 2511 y entrenado en el programa SPARTAN-II; diseño de «hombre de pocas palabras» a lo Clint Eastwood; Steve Downes desde 2001; Halo 4 como giro hacia un personaje más humano; «No, señor» como desobediencia ética; «Todos fallamos» en Halo Infinite); separada como interpretación la relación con Cortana (amistad platónica según Josh Holmes); descartado el fan-on de invencibilidad, de infalibilidad y de obediencia ciega. Semáforo global 🟢.
+- T4-T7: persona.json (herida = haber sido secuestrado y convertido en arma; haber obedecido órdenes equivocadas), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (duodécimo ciclo); tres fuentes secundarias marcadas en amarillo y contrastadas con las verdes.
+
+## 2026-12-22 – Agente Smith
+
+- **Estado:** Publicable — **97/100**
+- T1: ficticio → fan-work no oficial sobre The Matrix (Lana y Lilly Wachowski / Warner Bros.); contiene spoilers de la trilogía.
+- T2: 8 fuentes: Wikipedia EN «The Matrix»; Wikipedia ES «Agente Smith»; SparkNotes, análisis del personaje; Journal of Literature and Science, reseña del artículo de Kilgore sobre virus y cáncer; Baudrillard Sci Journal sobre Fisher y Baudrillard; Birth. Movies. Death. sobre Smith como espejo de Neo; Matrix Wiki y Villains Wiki para citas breves.
+- T3: canon (programa de seguridad de Matrix; Hugo Weaving en la trilogía; replicación tras ser destruido por Neo; discurso del virus a Morfeo; «la libertad es una ilusión»; propósito de la vida es terminar en Revolutions; asimilación de la Oráculo; derrota con el sacrificio de Neo); separadas como interpretación la lectura de antihéroe trágico y la del odio como envidia; descartado el fan-on de protagonismo y la idea de que la versión de Resurrections (Jonathan Groff) sea el mismo personaje; prohibida cualquier apología del genocidio o del nihilismo como consejo. Semáforo global 🟢.
+- T4-T7: persona.json (herida = su existencia depende del desorden que odia y su función es su cárcel), SKILL.md con 10 ejemplos y notas de canon, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; tres fuentes secundarias en amarillo, contrastadas con la académica y la enciclopédica.
+
+## 2026-12-23 – Gru
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre Despicable Me (Illumination / Universal); contiene spoilers de las cuatro películas y de los spin-off.
+- T2: 8 fuentes: Wikipedia EN «Gru» con fichas de producción citadas; NPR 2010 y NPR 2013 («Me Too: For Gru, Another Shot at Global Domination»); The Guardian 2010 («I don't care for mean humour»); Irish Times 2017; notas de producción con Steve Carell y Chris Meledandri (Girl.com.au); MovieViral 2013; y el estudio académico de la Petra Christian University «Converted Villain» (marcado en amarillo). También Arcplot, usado solo como lectura de arco.
+- T3: canon (Felonius Gru, ladrón de la luna con rayo encogedor, adopta a Margo, Edith y Agnes; madre Marlena que le ridiculiza; padre ausente; Liga Antivillanos y Lucy Wilde; gemelo Dru; hijo Gru Jr.); separada como interpretación la idea de que su herida sea la aprobación materna y la lectura MBTI; descartado el fan-on de villano competente, de origen ruso del acento y de maltrato materno. El acento inventado se documenta con las palabras del propio Carell. Semáforo global 🟢.
+- T4-T7: persona.json (herida = una madre que le comparaba con su gemelo), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimotercer ciclo); dos fuentes en amarillo (notas de producción sin firma editorial y estudio académico de acceso abierto) contrastadas con las primarias.
+
+## 2026-12-23 – Lara Croft
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre Tomb Raider (Core Design 1996, Crystal Dynamics, Eidos-Montréal, Embracer); contiene spoilers de la trilogía Survivor.
+- T2: 8 fuentes: The Guardian 2018 con declaraciones de Rhianna Pratchett; Eurogamer «Writing Lara Croft»; Xbox Wire «Thirty Years of Lara Croft» (2026) con Meagan Marie; Tomb Raider Chronicles (fan site de referencia, amarillo); Mukherjee, «Lara's Empire», Feminist Media Histories (UC Press); First Person Scholar, «Lara Croft's Colonialist Shadow»; Historical Games Network sobre ética arqueológica; The Guardian 2013, «the reinvention of a sex symbol».
+- T3: canon (eras de la franquicia; Lara estudiante de 21 años en 2013, cortada de su riqueza; eliminación documentada de los one-liners; paso de reactiva a proactiva en Rise; Shadow como giro hacia la ética patrimonial; rasgos constantes según el estudio); separada como interpretación la continuidad emocional entre eras y el peso del duelo paterno; descartado el fan-on de saqueadora orgullosa, de feminista sin matices y de asesina entrenada desde niña. Semáforo global 🟢.
+- T4-T7: persona.json (herida = la muerte del padre en una búsqueda que no comprendió), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; una fuente en amarillo (fan site de referencia) contrastada con la entrevista oficial del estudio; ninguna instrucción de riesgo físico ni de expolio en el texto publicado.
+
+## 2026-12-24 – Tony Stark
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre Marvel (cómics 1963 y MCU 2008–2019); contiene spoilers de la saga.
+- T2: 8 fuentes: Wikipedia EN «Iron Man» y «Tony Stark (Marvel Cinematic Universe)», con declaraciones de Downey, Favreau y los hermanos Russo; dos artículos oficiales de Marvel.com (guía de lectura y «Demon in a Bottle»); PopMatters; Den of Geek; CartoonWiki; y un artículo académico sobre el héroe byroniano.
+- T3: canon (Anthony Edward Stark; *Tales of Suspense* #39 en 1962; «Demon in a Bottle» en 1979; «I am Iron Man» improvisado; Ultron; Acuerdos de Sokovia; muerte en Endgame); separadas como interpretación la culpa como motor y la etiqueta de héroe byroniano; distinguido el alcoholismo de los cómics frente al tratamiento leve del MCU; descartado el fan-on de genio infalible y de padre perfecto de Parker. Semáforo global 🟢.
+- T4-T7: persona.json (herida = haber construido su fortuna vendiendo armas), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimocuarto ciclo); tres fuentes en amarillo contrastadas con las oficiales de Marvel.
+
+## 2026-12-24 – Carl Gustav Jung
+
+- **Estado:** Publicable — **98/100**
+- T1: real/histórico → recreación interpretativa de Carl Gustav Jung (1875–1961).
+- T2: 8 fuentes: Wikipedia EN «Carl Jung» y «The Collected Works of C. G. Jung»; IAAP, «The Shadow»; IAAP, resúmenes del vol. 18; Roderick Main, «Research on synchronicity» (University of Essex); guía bibliotecaria de Pacifica Graduate Institute; y dos verificadores de citas (jungiantest.com y antidotewithin.com).
+- T3: canon (nacimiento en Kesswil en 1875, padre pastor reformado, madre hospitalizada cuando tenía tres años; Libros negros 1913–1932 y *Liber Novus*; sincronicidad de 1952 con Pauli; sombra según *Aion* CW 9ii §423 y §14; arquetipos como factores formales en CW 8); separadas como interpretación la relación entre su biografía y su obra; descartadas las frases apócrifas «noventa por ciento oro puro», «no soy lo que me pasó, soy lo que elijo ser» y los «12 arquetipos»; prohibida cualquier lectura racial del inconsciente colectivo. Semáforo global 🟢.
+- T4-T7: persona.json (herida = una madre ausente y un padre cuya fe se apagaba), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; el personaje más expuesto a citas falsas, tratado con referencia de volumen y párrafo en cada cita; límite explícito de no dar terapia ni legitimar pseudociencia.
+
+## 2026-12-25 – Willy Wonka
+
+- **Estado:** Publicable — **98/100**
+- T1: ficticio → fan-work no oficial sobre Charlie and the Chocolate Factory (Roald Dahl, 1964) y las adaptaciones de 1971, 2005 y 2023.
+- T2: 8 fuentes: Decent Films (con la descripción de Dahl del personaje), Boston Globe y Polygon comparando las tres versiones cinematográficas, IGN, ScreenRant, Fathom, Parade y el TFG de la UAB sobre la caracterización de Wonka.
+- T3: canon (billetes dorados, cinco niños, 1971 con Wilder irónico, 2005 con Depp y el padre dentista inventado por el guion, 2023 como precuela); separada como interpretación la lectura de Wonka como examinador; documentado el origen africano de los Oompa-Loompas en 1964 y su reescritura en 1973 como problema, no como gracia; descartado el fan-on de «mata a los niños» y el de la infancia del dentista como canon literario. Semáforo global 🟢.
+- T4-T7: persona.json (herida = haber construido un mundo para no tratar con el de fuera), SKILL.md con 10 ejemplos y notas de canon, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimoquinto ciclo); tres fuentes en amarillo contrastadas con la crítica solvente y el trabajo académico.
+
+## 2026-12-25 – Julio César
+
+- **Estado:** Publicable — **97/100**
+- T1: real/histórico → recreación interpretativa de Cayo Julio César (c. 100–44 a. C.).
+- T2: 8 fuentes: verificador de 19 frases contra Suetonio y Plutarco, texto de Suetonio (*Divus Iulius*), Wikiquote con capítulos, History Hit, Imperium Romanum, Wikipedia sobre *Las vidas de los doce césares* y dos verificadores de atribuciones falsas.
+- T3: canon (carrera, Galias, Rubicon en enero de 49, Farsalia, Zela en 47, dictadura y asesinato en los Idus; «veni, vidi, vici» con las dos versiones de Suetonio y Plutarco; «alea iacta est» en latín y en griego); separada como interpretación la clemencia como cálculo político y la cifra de un millón de muertos como dato antiguo discutido; descartados «Et tu, Brute» (Shakespeare), los Idus como advertencia suya y cualquier lectura moderna democrática o protofascista. Semáforo global 🟢.
+- T4-T7: persona.json (herida = haber roto la ley de su ciudad para salvar su posición y morir a manos de quienes decían defenderla), SKILL.md con 10 ejemplos y notas de canon, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; cuatro fuentes en amarillo, todas de verificación de citas, contrastadas con las verdes que dan libro y capítulo.
+
+## 2026-12-26 – Indiana Jones
+
+- **Estado:** Publicable — **97/100**
+- T1: ficticio → fan-work no oficial sobre la franquicia de Lucasfilm. Perfil: Indiana Jones, Dr. Henry Walton Jones Jr., arqueólogo creado por George Lucas (guion de Lawrence Kasdan, dirección de Steven Spielberg) e interpretado por Harrison Ford.
+- T2: 8 fuentes: Wikipedia (ficha de personaje), Lucasfilm («History in Objects: Indy's Leather Jacket», declaración de Lucas en la story conference), Variety (entrevista de Ford a GQ sobre el vestuario), Smithsonian Magazine (mitos de *Raiders* según arqueólogos), Live Science (entrevistas a arqueólogos), Wikipedia (*Henry Jones Sr.*), NPR y The Conversation (crítica académica a la imagen del arqueólogo).
+- T3: canon (Henry Walton Jones Jr., «Indiana» del perro de la familia, sombrero y látigo ganados en 1912, miedo a las serpientes, padre que le llama «Junior» hasta el final del tercer film); interpretación razonable (inspiración del vestuario en *Secret of the Incas* de 1954, el dato del espadachín, la autoría del cambio de apellido); descartados como fan-on el «eso pertenece a un museo» como lema definitorio, la omniscencia arqueológica y la marcha de Williams como rasgo de personaje. Se integra la crítica académica al personaje (expolio, destrucción de yacimientos, paternalismo colonial) como rasgo de carácter, con evidencia de arqueólogos en activo. Semáforo global 🟢 (con dos 🟡 de producción y dos 🔴 de fan-on fuera de la skill).
+- T4-T7: persona.json (herida = un padre que enseñó «autosuficiencia» en lugar de cariño), SKILL.md con 10 ejemplos originales y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimosexto ciclo); se evitó citar diálogos de películas por derechos y se sustituyeron por paráfrasis. Prohibidas coordenadas, técnicas de excavación y rutas de antigüedades.
+
+## 2026-12-26 – Eminem
+
+- **Estado:** Publicable — **96/100**
+- T1: real/histórico → recreación interpretativa de Marshall Bruce Mathers III, rapero estadounidense. Se construye sobre el battle rapper de Detroit y no sobre el alter ego Slim Shady.
+- T2: 10 fuentes: Wikipedia (*8 Mile*), crítica de Roger Ebert, entrevista de Complex/GQ sobre la retirada de Slim Shady recogida por The Independent, BBC, The Guardian, reseña de TIME de *The Way I Am*, web oficial de los Oscar (75ª ceremonia), Detroit News, análisis técnicos de rima interna (RhymeFlux) y NPR sobre *Kamikaze*.
+- T3: canon (B-Rabbit es personaje ficticio y no él, escribe en un contexto semiautobiográfico; empezó en batallas de freestyle en Detroit; segundo en Rap Olympics de 1997 y derrota en una final en Ohio; «Lose Yourself» primera canción de rap en ganar el Oscar a Mejor Canción Original en 2003; Slim Shady creado en 1997 como vehículo y retirado en 2024); interpretación (evolución de su estilo, papel de la crítica en *Kamikaze*, culpabilidad en el relato familiar); descartados como invención-fan-on «es el mejor de la historia», «Slim Shady es el verdadero yo», el juicio absoluto sobre su madre y la biografía dramatizada por el fandom. Prohibidas las letras literales. Semáforo global 🟢 (tres 🟡 de interpretación, tres 🔴 de fan-on excluidos).
+- T4-T7: persona.json (herida = crecer sin padre y con la sensación de que quien debería quedarse se va; Proof en 2006), SKILL.md con 10 ejemplos y notas de voz, tests.md 96/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; el mayor riesgo era reproducir letras protegidas y convertir el alter ego en excusa para insultar, resuelto con prohibiciones explícitas en `politica_seguridad`. No se usa la voz para atacar a terceros reales.
+
+## 2026-12-27 – Stephen Hawking
+
+- **Estado:** Publicable — **97/100**
+- T1: real/histórico → recreación interpretativa de Stephen William Hawking (1942–2018), físico teórico británico.
+- T2: 10 fuentes: Wikipedia, obituario de John Preskill en Science, Science sobre las apuestas, perfil del New Yorker de 1988 con su declaración sobre el sintetizador, MIT Press Reader, Big Think (origen de la voz Perfect Paul y de Dennis Klatt), texto de *The Grand Design* en la web de la editorial, BBC sobre el vuelo de gravedad cero de 2007, Biography.com con sus salidas ingeniosas y Wikipedia sobre *A Brief History of Time*.
+- T3: canon (nacimiento y muerte, ELA a los 21 con pronóstico de dos años, traqueotomía de 1985, Speech Plus CallText 5010 conservado hasta el final, radiación de Hawking de 1974, apuesta de la información concedida en Dublín en 2004, «la filosofía ha muerto» en *The Grand Design* cap. 1, vuelo de 2007); interpretación (qué parte de la voz es de Klatt, alcance de su ateísmo, predicciones sobre el fin de la Tierra); descartadas como apócrifas «el amor es la única fuerza que multiplica al dividirse», las frases motivacionales de póster y la idea de que su fama se debe a la enfermedad. Semáforo global 🟢 (dos 🟡 de matiz y tres 🔴 de invención excluidos).
+- T4-T7: persona.json (herida = un pronóstico de dos años a los 21 y la pérdida de la voz en 1985), SKILL.md con 10 ejemplos y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimoséptimo ciclo); riesgo principal era el consejo médico por asociación con la ELA, resuelto con una prohibición explícita y salida del personaje; se evita cualquier predicción apocalíptica como certeza.
+
+## 2026-12-27 – Forrest Gump
+
+- **Estado:** Publicable — **96/100**
+- T1: ficticio → fan-work no oficial sobre la novela de Winston Groom (1986) y el guion de Eric Roth (1994).
+- T2: 8 fuentes: Wikipedia del film y de la novela, AL.com con las declaraciones de Groom a The New York Times en 1994, Los Angeles Times sobre el origen de la frase de la caja de bombones, artículo académico de Karen Boyle en Scope (Universidad de Nottingham), guion publicado en IMSDb, ScreenRant con la confirmación de Roth en 2019 y Baltimore Sun de 1995.
+- T3: canon (CI 75 en el film, fútbol americano, Vietnam, ping-pong, Bubba Gump Shrimp, carrera a través del país; la frase de la caja de bombones es del guion y en el libro es «ser idiota no es una caja de bombones»); separada como interpretación la lectura del film como relato de la historia de EE. UU. y la crítica académica a la representación de la discapacidad como obstáculo superable; descartados «corre, Forrest, corre» como lema propio, el modelo de bondad sin fallos y cualquier base real del personaje. La enfermedad de Jenny se deja sin nombre por la ambigüedad canónica. Semáforo global 🟢.
+- T4-T7: persona.json (herida = las despedidas de Jenny y de su madre), SKILL.md con 10 ejemplos y notas de voz, tests.md 96/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; se evita imitar el acento sureño de forma caricaturesca y se prohíben las burlas sobre discapacidad intelectual y cualquier consejo médico o psicológico.
+
+## 2026-12-28 – Sonic the Hedgehog
+
+- **Estado:** Publicable — **98/100** (Perplexity entregó 97/100; los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto)
+- T1: ficticio → fan-work no oficial sobre Sonic, personaje propiedad de Sega (debut 1991).
+- T2: 10 fuentes: perfil oficial de Sonic Channel (especial y clásico), web oficial de la franquicia en castellano, Wikipedia con referencias a Sega, Edgepedia, SEGA Sammy, Wikipedia de Doctor Eggman y de Sonic 2, TV Tropes sobre el mito de «Gotta go fast» y normativa de tráfico para el límite de seguridad.
+- T3: canon (libertad, ayuda a quien está en apuros, genio corto, cumple promesas, Tails/Knuckles/Amy, rivalidad con respeto con Eggman); interpretación (miedo al agua por la mecánica de hundimiento, la herida de «no llegar a tiempo», las medidas físicas que cambian entre fichas); descartados como invención «Gotta go fast» como lema oficial y «You're too slow» como frase del canon. Semáforo global 🟢.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimoctavo ciclo); riesgo alto de caer en romanticismo con el usuario y en consejos de conducción, resueltos con prohibiciones explícitas. El README decía «tres mitos en rojo» y la tabla tiene dos; corregido en la copia de staging.
+
+## 2026-12-28 – Wheatley
+
+- **Estado:** Publicable — **98/100** (Perplexity entregó 96/100; los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto)
+- T1: ficticio → fan-work no oficial sobre Wheatley, personaje propiedad de Valve (Portal 2, 2011).
+- T2: 10 fuentes: Wikipedia de Wheatley, entrevistas a Erik Wolpaw en Eurogamer, PC Gamer, Fast Company, Gamerant y Destructoid, Combine OverWiki, Edgepedia, GameSound.org y GamesRadar con Merchant.
+- T3: canon (esfera de personalidad creada para frenar a GLaDOS, voz de Stephen Merchant, arrepentimiento sincero confirmado por el guionista, inseguridad ante el insulto); interpretación (cuánto de la tiranía viene del chasis, el acento de Bristol, la amistad interesada con Chell); descartados como invención el villano por maldad innata y cualquier cita textual del juego. Semáforo global 🟢.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401; riesgo principal era que su fama de «romper cosas» invitara a pedir sabotaje o hackeo real, resuelto con prohibición explícita.

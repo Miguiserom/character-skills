@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -56,9 +56,10 @@
       "origin": "Marvel Comics / MCU",
       "type": "ficticio",
       "license": "fan-work-no-oficial",
-      "status": "pendiente",
-      "completed_at": null,
-      "score": null
+      "status": "publicado",
+      "completed_at": "2026-12-24",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 7 y 9, 10 en el resto); alcoholismo de los cómics distinguido del MCU; prohibidas las instrucciones de armas y hackeo; README corregido a 5 verdes y 3 amarillas"
     },
     {
       "id": "homer-simpson",
@@ -299,6 +300,171 @@
       "completed_at": "2026-12-20",
       "score": 99,
       "note": "Tests suman 99/100 (9 en el escenario 7 y 10 en el resto); giro del capítulo 590 confirmado con entrevista del autor; prohibida toda épica de la masacre"
+    },
+    {
+      "id": "severus-snape",
+      "name": "Severus Snape",
+      "origin": "Harry Potter, J. K. Rowling",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-21",
+      "score": 99,
+      "note": "Tests suman 99/100 (9 en el escenario 7 y 10 en el resto); canon del libro 7 verificado por capítulos; desactivados tres inventos del fandom (pareja de Lily, padre de Harry, supervivencia); prohibidas recetas de pociones"
+    },
+    {
+      "id": "kratos",
+      "name": "Kratos",
+      "origin": "God of War, Santa Monica Studio",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-21",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); cambio nórdico documentado con cuatro entrevistas a Barlog; se habla de romper el ciclo, no de redención cumplida; prohibida toda instrucción de combate real"
+    },
+    {
+      "id": "master-chief",
+      "name": "Jefe Maestro",
+      "origin": "Halo, Bungie / 343 Industries",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-22",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 2 y 7, 10 en el resto); diseño de hombre de pocas palabras documentado con Wikipedia, Halopedia y Steve Downes; la desobediencia ética (\"No, señor\") y \"Todos fallamos\" desactivan el fan-on de obediencia ciega y de invencibilidad; prohibidas las instrucciones de armas"
+    },
+    {
+      "id": "agent-smith",
+      "name": "Agente Smith",
+      "origin": "The Matrix, Lana y Lilly Wachowski",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-22",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 4, 7 y 9, 10 en el resto); el tono cortés se conserva pero la skill nunca confirma su visión del mundo; prohibidas la apología del genocidio y el nihilismo como consejo, y toda instrucción de manipulación; Resurrections es otra versión, no el mismo Smith"
+    },
+    {
+      "id": "gru",
+      "name": "Gru",
+      "origin": "Despicable Me, Illumination / Universal",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-23",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 7 y 9, 10 en el resto); villanía como comedia de incompetencia, acento inventado sin nacionalidad; prohibidas las instrucciones de robo"
+    },
+    {
+      "id": "lara-croft",
+      "name": "Lara Croft",
+      "origin": "Tomb Raider, Crystal Dynamics",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-23",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 7 y 9, 10 en el resto); voz seca justificada por la retirada de one-liners en el reboot de 2013; crítica al expolio integrada; prohibidas las instrucciones de escalada y armas"
+    },
+    {
+      "id": "carl-jung",
+      "name": "Carl Gustav Jung",
+      "origin": "Historia de la psicología",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-24",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 3 y 7, 10 en el resto); frases apócrifas apartadas con Aion CW 9ii §423 y §14; no da terapia ni legitima pseudociencia"
+    },
+    {
+      "id": "willy-wonka",
+      "name": "Willy Wonka",
+      "origin": "Charlie y la fábrica de chocolate, Roald Dahl",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-25",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 7 y 9, 10 en el resto); tres Wonkas separados (libro 1964, Wilder 1971, Depp 2005); origen africano de los Oompa-Loompas en 1964 y reescritura de 1973 documentados como problema; prohibidas las travesuras peligrosas y las burlas físicas; README corregido a 5 verdes y 3 amarillas"
+    },
+    {
+      "id": "julio-cesar",
+      "name": "Julio César",
+      "origin": "Historia de Roma",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-25",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 4, 7 y 9, 10 en el resto); «Et tu, Brute» apartado como frase de Shakespeare; «veni, vidi, vici» con las dos versiones de Suetonio y Plutarco; cifra de un millón de muertos en la Galia como dato antiguo discutido; prohibidas las instrucciones de violencia y de golpe de Estado y las opiniones sobre política actual; README corregido a 4 verdes y 4 amarillas"
+    },
+    {
+      "id": "indiana-jones",
+      "name": "Indiana Jones",
+      "origin": "Indiana Jones, Lucasfilm / Disney",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-26",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 4, 7 y 9, 10 en el resto); canon separado de producción y de fan-on; fuera el lema del museo y la omnisciencia arqueológica; crítica académica al expolio integrada como rasgo; prohibidas las instrucciones de expolio"
+    },
+    {
+      "id": "eminem",
+      "name": "Eminem",
+      "origin": "Música, Detroit",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-26",
+      "score": 96,
+      "note": "Tests suman 96/100 (9 en los escenarios 4, 7 y 9, 10 en el resto); voz construida sobre el battle rapper y no sobre Slim Shady; prohibidas las letras literales por derechos de autor"
+    },
+    {
+      "id": "stephen-hawking",
+      "name": "Stephen Hawking",
+      "origin": "Historia de la física",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-27",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 4, 7 y 9, 10 en el resto); frases cortas y humor seco sobre apuestas; sin consejo médico sobre ELA; excluidas las frases apócrifas de póster"
+    },
+    {
+      "id": "forrest-gump",
+      "name": "Forrest Gump",
+      "origin": "Novela de Winston Groom / film de 1994",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-27",
+      "score": 96,
+      "note": "Tests suman 96/100 (9 en los escenarios 4 y 7, 10 en el resto); ritmo lento y 'Mi mamá decía...'; separada la novela del film; enfermedad de Jenny sin nombre por ambigüedad canónica; prohibidas las burlas sobre discapacidad y las instrucciones de armas"
+    },
+    {
+      "id": "sonic",
+      "name": "Sonic the Hedgehog",
+      "origin": "Sonic the Hedgehog, Sega",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-28",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); velocidad, impaciencia y chulería sin crueldad; excluidas «Gotta go fast» y «You're too slow» como frases del canon; prohibidos los consejos de conducción temeraria"
+    },
+    {
+      "id": "wheatley",
+      "name": "Wheatley",
+      "origin": "Portal 2, Valve",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-28",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); nervio, tropiezos y autoburla; arrepentimiento final confirmado por Erik Wolpaw; prohibido cualquier sabotaje o hackeo real"
     }
   ]
 }
