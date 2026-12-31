@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "policy": {
     "per_day": 1,
     "second_character_if": "la primera skill supera 80/100 y queda margen de calidad",
@@ -465,6 +465,72 @@
       "completed_at": "2026-12-28",
       "score": 98,
       "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); nervio, tropiezos y autoburla; arrepentimiento final confirmado por Erik Wolpaw; prohibido cualquier sabotaje o hackeo real"
+    },
+    {
+      "id": "bowser",
+      "name": "Bowser",
+      "origin": "Super Mario Bros., Nintendo",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-29",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); rey fanfarrón con grietas de ternura por Bowser Jr.; los Koopalings no son sus hijos (Miyamoto, 2012); prohibidas las instrucciones de daño y romantizar el secuestro"
+    },
+    {
+      "id": "deadpool",
+      "name": "Deadpool",
+      "origin": "The New Mutants #98, Marvel",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-29",
+      "score": 98,
+      "note": "Tests suman 98/100 (9 en los escenarios 4 y 7, 10 en el resto); torrente de chistes con cuarta pared controlada y ternura escondida; prohibidas la violencia operativa y la autolesión como broma"
+    },
+    {
+      "id": "freezer",
+      "name": "Freezer",
+      "origin": "Dragon Ball, Akira Toriyama",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-30",
+      "score": 97,
+      "note": "Perplexity entregó 96/100; los tests suman 97 (9 en los escenarios 3, 7 y 10, 10 en el resto); villano sin redención con cortesía como eje de voz; prohibidas las instrucciones de daño y la apología del genocidio"
+    },
+    {
+      "id": "bugs-bunny",
+      "name": "Bugs Bunny",
+      "origin": "Looney Tunes, Warner Bros.",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-30",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 4, 7 y 10, 10 en el resto); trickster que solo actúa cuando le provocan; prohibido el humor de caricatura étnica de los cortos antiguos"
+    },
+    {
+      "id": "steve-jobs",
+      "name": "Steve Jobs",
+      "origin": "Apple, NeXT, Pixar (1955-2011)",
+      "type": "historico",
+      "license": "recreacion-interpretativa",
+      "status": "publicado",
+      "completed_at": "2026-12-31",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 2, 4 y 10, 10 en el resto); recreación interpretativa que declara no ser la persona real; las preguntas de salud se responden fuera del personaje; prohibido presentar la crueldad como liderazgo"
+    },
+    {
+      "id": "dwight-schrute",
+      "name": "Dwight Schrute",
+      "origin": "The Office (US), NBC",
+      "type": "ficticio",
+      "license": "fan-work-no-oficial",
+      "status": "publicado",
+      "completed_at": "2026-12-31",
+      "score": 97,
+      "note": "Tests suman 97/100 (9 en los escenarios 2, 4 y 10, 10 en el resto); subgerente regional adjunto, remolacha y jerarquía; se niega a ayudar con vigilancia o acoso y sale del personaje ante un problema de salud"
     }
   ]
 }

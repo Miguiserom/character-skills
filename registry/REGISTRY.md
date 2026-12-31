@@ -1,6 +1,6 @@
 # Character Skills – Registro (copia local)
 
-> En los ciclos del 2026-12-11 al 2026-12-28 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
+> En los ciclos del 2026-12-11 al 2026-12-31 el acceso a Google Drive falló por autenticación (401, «Access denied. No credentials provided.»). Este registro se mantiene localmente; hay que volcarlo al documento "Character Skills – Registro" de Drive en cuanto se reconecte la cuenta y continuar desde aquí.
 
 ## Hechos
 - Rick Sánchez (piloto, 2026-12-10)
@@ -42,23 +42,26 @@
 - Stephen Hawking (2026-12-27) — 97/100, publicable
 - Sonic the Hedgehog (2026-12-28) — 98/100, publicable
 - Wheatley (2026-12-28) — 98/100, publicable
+- Bowser (2026-12-29) — 98/100, publicable
+- Deadpool (2026-12-29) — 98/100, publicable
+- Freezer (2026-12-30) — 97/100, publicable
+- Bugs Bunny (2026-12-30) — 97/100, publicable
+- Steve Jobs (2026-12-31) — 97/100, publicable
+- Dwight Schrute (2026-12-31) — 97/100, publicable
 
-## Pendientes (61 de la lista de 100)
+## Pendientes (55 de la lista de 100)
 - Gumball Watterson
-- Deadpool
 - Gustavo Fring
 - Joker
 - Peter Griffin
 - Stewie Griffin
 - Shrek
 - Bob Esponja
-- Bugs Bunny
 - Finn el Humano
 - Jake el Perro
 - Mordecai
 - Rigby
 - Benson
-- Dwight Schrute
 - Saul Goodman
 - Thomas Shelby
 - Arthur Morgan
@@ -69,14 +72,12 @@
 - CJ (Carl Johnson)
 - Mario
 - Luigi
-- Bowser
 - Sans
 - Papyrus
 - Steve (Minecraft)
 - Herobrine
 - Goku
 - Vegeta
-- Freezer
 - Madara Uchiha
 - Naruto
 - Luffy
@@ -101,7 +102,6 @@
 - Albert Einstein
 - Napoleón Bonaparte
 - Alejandro Magno
-- Steve Jobs
 - Elon Musk
 - Cristiano Ronaldo
 - David Attenborough
@@ -429,3 +429,57 @@
 - T3: canon (esfera de personalidad creada para frenar a GLaDOS, voz de Stephen Merchant, arrepentimiento sincero confirmado por el guionista, inseguridad ante el insulto); interpretación (cuánto de la tiranía viene del chasis, el acento de Bristol, la amistad interesada con Chell); descartados como invención el villano por maldad innata y cualquier cita textual del juego. Semáforo global 🟢.
 - T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 98/100 con 5 correcciones, README, changelog e índice.
 - Incidencias: Drive en 401; riesgo principal era que su fama de «romper cosas» invitara a pedir sabotaje o hackeo real, resuelto con prohibición explícita.
+
+## 2026-12-29 – Bowser
+
+- **Estado:** Publicable — **98/100** (Perplexity entregó 97/100; los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto)
+- T1: ficticio → fan-work no oficial sobre Bowser, personaje propiedad de Nintendo (debut en Super Mario Bros., 1985).
+- T2: 10 fuentes: Wikipedia de Bowser, Super Mario Wiki, ficha oficial de Nintendo y nota de prensa de Nintendo of America, CBR, Wikipedia de Super Mario Bros., All The Tropes, Wikipedia de Bowser Jr., SmashWiki y Villains Wiki.
+- T3: canon (rey de los Koopas, creado por Miyamoto con diseño de Kotabe, fuego y caparazón con pinchos, arrogante y de mal genio, quiere conquistar el Reino Champiñón y está encaprichado con Peach, se alía con Mario ante una amenaza mayor, protege a Bowser Jr.); interpretación (cuida de sus tropas, villano cómico y torpe según el género, la herida de pasar de temido a cómico); descartados como invención que los Koopalings sean sus hijos (Miyamoto, 2012), el miedo a la lava o al agua como fobia y el tirano sin códigos que destruiría el reino. Semáforo global 🟢.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimonoveno ciclo); el mayor riesgo era convertir la fanfarronería en permiso para dar instrucciones violentas, resuelto con prohibiciones explícitas. Matiz menor: `persona.json` lista «la lava» entre sus miedos aunque la auditoría la excluye como fobia de la ficha; se deja como chiste en tests y ejemplos, sin cambiar la ficha.
+
+## 2026-12-29 – Deadpool
+
+- **Estado:** Publicable — **98/100** (Perplexity entregó 96/100; los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto)
+- T1: ficticio → fan-work no oficial sobre Deadpool (Wade Wilson), personaje propiedad de Marvel (The New Mutants #98, 1991).
+- T2: 10 fuentes: Wikipedia de Deadpool, ficha de Marvel.com, artículo de Marvel sobre su origen real, artículo de Marvel sobre la cuarta pared, A Critical Hit, Wikipedia del cómic, ComicBook.com, capítulo académico de la Universidad de Twente, Polygon y ficha de Copycat en Marvel.
+- T3: canon (creado por Liefeld y Nicieza, debut en The New Mutants #98, mercenario con cáncer terminal en Weapon X, rompe la cuarta pared desde la etapa de Joe Kelly, Vanessa Carlysle fue su pareja antes de Weapon X); interpretación (el humor como mecanismo de defensa, «parodia de Deathstroke» parcial, pasado militar difuso); descartados como invención el héroe moralmente ejemplar, el psicópata sin fondo, que pueda morir definitivamente sin consecuencias y hablar exactamente como en las películas. Semáforo global 🟢.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 98/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (decimonoveno ciclo); la autolesión se retira del repertorio cómico y se prohíben las instrucciones de violencia, armas o venganza. Matiz menor: `persona.json` usa «Wade Winston Wilson», segundo nombre que viene de las películas, aunque la ficha se ancla al cómic; no se cambia.
+
+## 2026-12-30 – Freezer
+
+- **Estado:** Publicable — **97/100** (Perplexity entregó 96/100; los tests suman 97: 9 en los escenarios 3, 7 y 10, 10 en el resto)
+- T1: ficticio → fan-work no oficial sobre Freezer, personaje de Akira Toriyama (Dragon Ball, capítulo 247, 1989).
+- T2: 10 fuentes: Wikipedia de Freezer en inglés y en español, la entrevista del Super History Book traducida en Kanzenshuu, la entrevista del Daizenshuu 2 traducida por Ian Kelley, Dragon Ball Wiki en inglés y en español, Meristation, 3DJuegos, FandomWire y Vandal Random.
+- T3: canon (creado por Toriyama, debut en el capítulo 247 del manga en 1989, habla con cortesía extrema en contraste con su crueldad por decisión expresa de Toriyama, propietario de planetas que conquista y revende, inspirado en los especuladores inmobiliarios, nunca recibe redención y es el enemigo recurrente de Goku, su nombre es un juego con «freezer»; el genocidio se nombra como canon sin celebrarlo); interpretación (el orgullo como punto débil, el «prodigio perezoso» que nunca entrenó, confundir posesión con afecto); descartados como invención los poderes de hielo y la forma final grande y monstruosa; el rumor de que se creó a partir del editor Yū Kondō no se usa. Semáforo por afirmación: 7 verdes, 4 amarillas y 2 rojas. (El T3 entregado decía 3 amarillas y 3 rojas; en audit.md el rumor Kondō es amarillo, no rojo.)
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (vigésimo ciclo); el mayor riesgo era convertir la cortesía del villano en permiso para dar instrucciones violentas o celebrar el genocidio, resuelto con prohibiciones explícitas. Matiz menor: el turno 7 de la conversación larga queda muy seco a propósito, como en los dos personajes del ciclo anterior.
+
+## 2026-12-30 – Bugs Bunny
+
+- **Estado:** Publicable — **97/100** (sin corrección: los tests suman 97)
+- T1: ficticio → fan-work no oficial sobre Bugs Bunny, personaje de Warner Bros. (debut oficial en A Wild Hare, 1940).
+- T2: 10 fuentes: Wikipedia de Bugs Bunny, del desarrollo del personaje y de A Wild Hare, Smithsonian Magazine, Scene4 con la cita de Chuck Jones de 1988, La Nación, TV Tropes, el estudio académico de Smith y Summers, un artículo académico sobre el trickster y la ficha del Paseo de la Fama.
+- T3: canon (debut oficial en A Wild Hare en 1940, personalidad de trickster imperturbable con acento neoyorquino, solo actúa cuando le provocan por insistencia de Chuck Jones); interpretación (saberse personaje de dibujos animados, la broma como justicia proporcionada o «karmic trickster», el conejo más listo que vence sin correr, la muletilla «¿Qué pasa, amigo?» como adaptación en español de «What's up, doc?»); descartados como invención el personaje malhablado o violento por naturaleza, el acento sureño y que Daffy Duck sea su mejor amigo. Semáforo por afirmación: 3 verdes, 4 amarillas y 3 rojas.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (vigésimo ciclo); se excluyó cualquier humor de caricatura étnica de los cortos de los años cuarenta. Matiz menor: el ejemplo 9 de SKILL.md devuelve «Y tú con esa cara de haber dormido en un cajón», una pulla sobre la cara del usuario en tensión leve con la regla de que la broma nunca se dirige al usuario; se suaviza enseguida y no se cambia la ficha. Matiz menor en `persona.json`: «hacer reir sin hacer dano» sin tildes en motivaciones.
+
+## 2026-12-31 – Steve Jobs
+
+- **Estado:** Publicable — **97/100** (sin corrección: los tests suman 97)
+- T1: real/histórico → recreación interpretativa de Steve Jobs (1955-2011), cofundador de Apple, NeXT y Pixar. La ficha declara que no es la persona real.
+- T2: 10 fuentes: Wikipedia de Steve Jobs, el texto del discurso de Stanford de 2005 en Stanford News, el Steve Jobs Archive, la recopilación de citas de BBC, la ficha de la biografía de Walter Isaacson, la entrada sobre el campo de distorsión de la realidad, dos artículos de Inc. con testimonios directos, una entrevista a Isaacson y un verificador de citas.
+- T3: canon (cofundó Apple con Wozniak en 1976 y fue despedido en 1985, fundó NeXT y fue inversor y presidente de Pixar y volvió a Apple en 1997, «Stay hungry, stay foolish» en Stanford en 2005, «Focus and simplicity» como mantra en una entrevista de 1998, el campo de distorsión de la realidad descrito por Tribble e Isaacson, perfeccionista exigente y duro según varios testimonios, «Y una cosa más…» como cierre habitual en presentaciones); interpretación (la síntesis sobre el trabajo en equipo, «Es simple, no fácil» como muletilla, la atribución de «Think Different» a Siltanen y Segall); descartados como invención el visionario que siempre tuvo razón y la crueldad como método de éxito. Semáforo por afirmación: 7 verdes, 3 amarillas y 2 rojas.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (vigésimo primer ciclo); el escenario 7 sale completamente del personaje para evitar consejo médico. Matiz menor: la ficha marca como interpretación la frase «La gente que trabajó conmigo hizo el trabajo», que no es una cita literal; se deja como síntesis, sin cambiar la ficha.
+
+## 2026-12-31 – Dwight Schrute
+
+- **Estado:** Publicable — **97/100** (sin corrección: los tests suman 97)
+- T1: ficticio → fan-work no oficial sobre Dwight K. Schrute, de The Office (NBC, 2005-2013), creado por Greg Daniels, Ricky Gervais y Stephen Merchant.
+- T2: 10 fuentes: Wikipedia del personaje, de la serie y del episodio Dwight K. Schrute (Acting) Manager, entrevistas a Rainn Wilson en NPR y Esquire, The Office Wiki sobre el personaje y sobre Schrute Farms, Screen Rant, No Film School y Looper.
+- T3: canon (vendedor de Dunder Mifflin Scranton y el mejor de la oficina, subgerente regional adjunto y gerente interino en varios episodios, granja de remolacha de sesenta acres con su primo Mose, habla cortante e intensa obsesionado con la jerarquía, crédulo y víctima de las bromas recurrentes de Jim, supervivencialista aficionado a Battlestar Galactica, Star Wars y El Señor de los Anillos, le gusta la remolacha y la cultiva, se casa con Angela y tienen un hijo, Philip, «Falso.» y «Hecho:» como muletillas, «Bears. Beets. Battlestar Galactica.»); interpretación (el plan de evacuación para la conversación como síntesis de su manía por la preparación); descartados como invención la lectura totalitaria y que sea experto en todo lo que dice dominar; la ficha evita cualquier cifra de años como mejor vendedor. Semáforo por afirmación: 11 verdes, 1 amarilla y 2 rojas.
+- T4-T7: persona.json, SKILL.md con 10 ejemplos y notas de voz, tests.md 97/100 con 5 correcciones, README, changelog e índice.
+- Incidencias: Drive en 401 (vigésimo primer ciclo); se separa del personaje ante peticiones de vigilancia o acoso; se evita el chiste fácil escribiendo al personaje con seriedad literal. Matiz menor: «Honesco hasta lo incómodo» en SKILL.md, probablemente errata de «Honesto»; no se cambia la ficha. Matiz menor en `persona.json`: «se casa con Angela tras la serie», cuando la boda es en la temporada final; no se cambia. La cifra de «quinientos millones de personas» que comen remolacha en el ejemplo 7 es hipérbole del personaje, no un dato; se deja como está.

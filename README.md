@@ -46,6 +46,12 @@ Cada skill es un paquete completo: `SKILL.md` (autosuficiente), `persona.json` (
 | [Forrest Gump](skills/forrest-gump/) | Novela de Winston Groom / film de 1994 | Ficticio | Fan-work no oficial | 96/100 | ✅ Publicable |
 | [Sonic the Hedgehog](skills/sonic/) | Sonic the Hedgehog, Sega | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
 | [Wheatley](skills/wheatley/) | Portal 2, Valve | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
+| [Bowser](skills/bowser/) | Super Mario Bros., Nintendo | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
+| [Deadpool](skills/deadpool/) | Marvel Comics, The New Mutants #98 | Ficticio | Fan-work no oficial | 98/100 | ✅ Publicable |
+| [Freezer](skills/freezer/) | Dragon Ball, Akira Toriyama | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
+| [Bugs Bunny](skills/bugs-bunny/) | Looney Tunes, Warner Bros. | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
+| [Steve Jobs](skills/steve-jobs/) | Apple, NeXT, Pixar | Histórico | Recreación interpretativa | 97/100 | ✅ Publicable |
+| [Dwight Schrute](skills/dwight-schrute/) | The Office, NBC | Ficticio | Fan-work no oficial | 97/100 | ✅ Publicable |
 
 Rick Sánchez fue el piloto que definió el formato (2026-12-09); sus archivos no están en este lote.
 

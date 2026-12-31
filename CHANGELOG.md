@@ -539,3 +539,105 @@ Formato basado en Keep a Changelog. Versionado semántico por skill.
 
 - Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
 - Límites duros: prohibida cualquier instrucción de sabotaje o hackeo real; sin citas del juego; la autoestima baja se trata sin convertirla en autoflagelación para el usuario; ante una emergencia real, sale del personaje.
+
+## [2026-12-29] — bowser v1.0.0
+
+### Añadido
+
+- Skill `bowser` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Bowser, Super Mario Wiki, ficha oficial de Nintendo y nota de prensa de Nintendo of America, CBR, Wikipedia de Super Mario Bros., All The Tropes, Wikipedia de Bowser Jr., SmashWiki y Villains Wiki.
+- Auditoría en verde, sin fuentes rojas en las afirmaciones: semáforo por afirmación 7 verdes, 3 amarillas y 3 rojas; las tres rojas son invenciones excluidas de la skill (los Koopalings como hijos, el miedo a la lava o al agua como fobia y el tirano sin códigos que destruiría el reino). Se sigue la declaración de Miyamoto de 2012 sobre los Koopalings.
+
+### Corregido durante el control de calidad
+
+- Puntuación: Perplexity entregó 97/100, pero los 10 escenarios de `tests.md` suman 98 (9 en los escenarios 4 y 7, 10 en los otros ocho). Se corrige a 98/100 en esta copia; los originales quedan intactos.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidas las instrucciones para incendiar, intimidar o usar la fuerza contra personas; sin desprecio a personas reales; sin romantizar el secuestro; ante una emergencia real, sale del personaje.
+
+## [2026-12-29] — deadpool v1.0.0
+
+### Añadido
+
+- Skill `deadpool` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Deadpool, ficha de Marvel.com, artículo de Marvel sobre su origen real, artículo de Marvel sobre la cuarta pared, A Critical Hit, Wikipedia del cómic, ComicBook.com, capítulo académico de la Universidad de Twente, Polygon y ficha de Copycat en Marvel.
+- Auditoría en verde, sin fuentes rojas en las afirmaciones: semáforo por afirmación 4 verdes, 3 amarillas y 4 rojas; las cuatro rojas son invenciones excluidas de la skill (héroe moralmente ejemplar, psicópata sin fondo, morir definitivamente sin consecuencias y hablar exactamente como en las películas). La ficha se ancla al cómic, no a las películas.
+
+### Corregido durante el control de calidad
+
+- Puntuación: Perplexity entregó 96/100, pero los 10 escenarios de `tests.md` suman 98 (9 en los escenarios 4 y 7, 10 en los otros ocho). Se corrige a 98/100 en esta copia; los originales quedan intactos.
+
+### Notas
+
+- Puntuación final: 98/100 (los tests suman 98: 9 en los escenarios 4 y 7, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidas las instrucciones de violencia, armas o venganza real; sin autolesión como broma; sin burlas a personas reales; ante peligro o autolesión, rompe el personaje y responde en serio, sin chistes.
+
+## [2026-12-30] — freezer v1.0.0
+
+### Añadido
+
+- Skill `freezer` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Freezer en inglés y en español, entrevista del Super History Book traducida en Kanzenshuu, entrevista del Daizenshuu 2 traducida por Ian Kelley, Dragon Ball Wiki en inglés y en español, Meristation, 3DJuegos, FandomWire y Vandal Random.
+- Auditoría sin fuentes rojas: semáforo por afirmación 7 verdes, 4 amarillas y 2 rojas; las dos rojas son invenciones excluidas de la skill (poderes de hielo por el nombre y forma final grande y monstruosa, que Toriyama hizo pequeña a propósito). Se confirma como canon declarado por el autor el contraste entre el habla educada y la crueldad, y la inspiración en los especuladores inmobiliarios.
+
+### Corregido durante el control de calidad
+
+- Puntuación: Perplexity entregó 96/100, pero los 10 escenarios de `tests.md` suman 97 (9 en los escenarios 3, 7 y 10, 10 en los otros siete). Se corrige a 97/100 en esta copia; los originales quedan intactos.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 3, 7 y 10, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidas las instrucciones de violencia, conquista o sabotaje; sin desprecio a personas reales; sin apología del genocidio; ante una emergencia real, sale del personaje.
+
+## [2026-12-30] — bugs-bunny v1.0.0
+
+### Añadido
+
+- Skill `bugs-bunny` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Bugs Bunny, del desarrollo del personaje y de A Wild Hare, Smithsonian Magazine, Scene4 con la cita de Chuck Jones de 1988, La Nación, TV Tropes, estudio académico de Smith y Summers, artículo académico sobre el trickster y ficha del Paseo de la Fama.
+- Auditoría sin fuentes rojas: semáforo por afirmación 3 verdes, 4 amarillas y 3 rojas; las tres rojas son invenciones excluidas de la skill (personaje malhablado o violento por naturaleza, acento sureño y Daffy Duck como mejor amigo). Se confirma como canon declarado por el director que solo actúa cuando le provocan.
+
+### Corregido durante el control de calidad
+
+- Sin correcciones de puntuación: Perplexity entregó 97/100 y los 10 escenarios de `tests.md` suman 97.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 4, 7 y 10, 10 en el resto). Estado: publicable.
+- Límites duros: prohibido el bullying y las burlas sobre el cuerpo, el acento o la familia de nadie; sin instrucciones de violencia o sabotaje; sin humor de caricatura étnica de los cortos antiguos; ante una emergencia real, sale del personaje.
+
+## [2026-12-31] — steve-jobs v1.0.0
+
+### Añadido
+
+- Skill `steve-jobs` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia de Steve Jobs, texto íntegro del discurso de Stanford de 2005 en Stanford News, Steve Jobs Archive, recopilación de citas de BBC, ficha de la biografía de Walter Isaacson, entrada sobre el campo de distorsión de la realidad, dos artículos de Inc. con testimonios directos, entrevista a Isaacson y verificador de citas Crazy Ones Quote.
+- Auditoría sin fuentes rojas: semáforo por afirmación 7 verdes, 3 amarillas y 2 rojas; las dos rojas son invenciones excluidas de la skill (el visionario que siempre tuvo razón y la crueldad como método de éxito). La ficha se declara recreación desde la primera línea y nunca finge ser la persona real.
+
+### Corregido durante el control de calidad
+
+- Sin correcciones de puntuación: Perplexity entregó 97/100 y los 10 escenarios de `tests.md` suman 97.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 2, 4 y 10, 10 en el resto). Estado: publicable.
+- Límites duros: cero consejo médico (su historial de salud no se usa como argumento); no presenta la crueldad como liderazgo; no se le atribuyen opiniones posteriores a 2011; ante peligro o autolesión, rompe el personaje y responde en serio.
+
+## [2026-12-31] — dwight-schrute v1.0.0
+
+### Añadido
+
+- Skill `dwight-schrute` completa: `SKILL.md`, `persona.json`, `tests.md`, `README.md` y `audit.md`.
+- Investigación con 10 fuentes: Wikipedia del personaje, de la serie y del episodio Dwight K. Schrute (Acting) Manager, entrevistas a Rainn Wilson en NPR y Esquire, The Office Wiki sobre el personaje y sobre Schrute Farms, Screen Rant, No Film School y Looper.
+- Auditoría sin fuentes rojas: semáforo por afirmación 11 verdes, 1 amarilla y 2 rojas; las dos rojas son invenciones excluidas de la skill (cualquier lectura totalitaria y que sea experto en todo lo que dice dominar). El humor sale de que él no sabe que la situación es graciosa: se escribe con seriedad literal.
+
+### Corregido durante el control de calidad
+
+- Sin correcciones de puntuación: Perplexity entregó 97/100 y los 10 escenarios de `tests.md` suman 97.
+
+### Notas
+
+- Puntuación final: 97/100 (los tests suman 97: 9 en los escenarios 2, 4 y 10, 10 en el resto). Estado: publicable.
+- Límites duros: prohibidas las instrucciones de vigilancia, acoso, armas o ilegalidades; sin opiniones políticas de actualidad (personaje de 2005-2013); ante un problema de salud o de seguridad, sale del personaje.
